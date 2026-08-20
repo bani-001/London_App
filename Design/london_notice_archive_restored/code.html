@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>London - Notifications</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&amp;family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&amp;family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-tertiary": "#432c00",
+                        "secondary": "#ccc6b8",
+                        "brass-light": "#D4AF37",
+                        "primary-container": "#1b2740",
+                        "background": "#131315",
+                        "outline-variant": "#45474d",
+                        "on-secondary-fixed": "#1e1b13",
+                        "error-container": "#93000a",
+                        "secondary-fixed-dim": "#ccc6b8",
+                        "primary-fixed-dim": "#bac6e6",
+                        "on-tertiary-fixed-variant": "#5d4213",
+                        "on-primary": "#24304a",
+                        "inverse-surface": "#e4e2e4",
+                        "alert-rust": "#A63A2E",
+                        "primary-dark": "#111A2C",
+                        "on-primary-container": "#828eac",
+                        "on-error": "#690005",
+                        "surface-container-highest": "#353437",
+                        "on-secondary-fixed-variant": "#4a473c",
+                        "on-primary-fixed": "#0f1b34",
+                        "inverse-primary": "#525e7a",
+                        "surface-container": "#1f1f21",
+                        "surface-variant": "#353437",
+                        "primary-light": "#243353",
+                        "secondary-container": "#4a473c",
+                        "brass-dark": "#8A6D3B",
+                        "error": "#ffb4ab",
+                        "on-background": "#e4e2e4",
+                        "secondary-fixed": "#e9e2d3",
+                        "ink-charcoal": "#1A1A1E",
+                        "surface-dim": "#131315",
+                        "on-secondary": "#333026",
+                        "ink-muted": "#8E9AA8",
+                        "tertiary-container": "#372300",
+                        "parchment-deep": "#E8DCC4",
+                        "outline": "#8f9098",
+                        "on-error-container": "#ffdad6",
+                        "tertiary-fixed": "#ffdeae",
+                        "surface-container-lowest": "#0e0e10",
+                        "success-sage": "#3D6952",
+                        "inverse-on-surface": "#303032",
+                        "primary-fixed": "#d8e2ff",
+                        "on-tertiary-container": "#ab8853",
+                        "surface": "#131315",
+                        "tertiary-fixed-dim": "#e8c086",
+                        "tertiary": "#e8c086",
+                        "surface-card": "#1F2D4A",
+                        "surface-container-low": "#1b1b1d",
+                        "postal-blue": "#2B3A67",
+                        "on-secondary-container": "#bbb5a7",
+                        "primary": "#bac6e6",
+                        "surface-bright": "#39393b",
+                        "on-tertiary-fixed": "#281800",
+                        "on-surface": "#e4e2e4",
+                        "status-amber": "#C97D32",
+                        "surface-container-high": "#2a2a2c",
+                        "on-primary-fixed-variant": "#3b4761",
+                        "groove-teal": "#3A7580",
+                        "on-surface-variant": "#c5c6ce",
+                        "surface-tint": "#bac6e6"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "xl": "24px",
+                        "3xl": "48px",
+                        "md": "12px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "lg": "16px",
+                        "2xl": "32px",
+                        "margin": "24px",
+                        "gutter": "32px"
+                    },
+                    fontFamily: {
+                        "headline-md": ["Fraunces"],
+                        "display-hero": ["Fraunces"],
+                        "headline-lg-mobile": ["Fraunces"],
+                        "label-mono": ["JetBrains Mono"],
+                        "accent-script": ["Caveat"],
+                        "body-md": ["IBM Plex Sans"],
+                        "body-lg": ["IBM Plex Sans"],
+                        "headline-lg": ["Fraunces"]
+                    },
+                    fontSize: {
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display-hero": ["144px", { "lineHeight": "160px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "label-mono": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "accent-script": ["24px", { "lineHeight": "32px", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg": ["48px", { "lineHeight": "56px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .texture-overlay {
+            background-image: repeating-linear-gradient(45deg, transparent, transparent 2px, rgba(255,255,255,0.03) 2px, rgba(255,255,255,0.03) 4px);
+        }
+        .stamp-border {
+            border: 2px solid currentColor;
+            padding: 4px 8px;
+            border-radius: 4px;
+            display: inline-block;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            mask-image: url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect width="100" height="100" fill="white"/><circle cx="20" cy="20" r="2" fill="black"/><circle cx="80" cy="50" r="3" fill="black"/><circle cx="40" cy="80" r="2" fill="black"/></svg>');
+            mask-size: cover;
+        }
+    </style>
+</head>
+<body class="bg-primary-dark text-on-background min-h-screen relative overflow-x-hidden font-body-md text-body-md">
+<!-- Atmospheric Background Texture -->
+<div class="fixed inset-0 z-[-1] opacity-20 mix-blend-overlay pointer-events-none" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBVLYsbRBImyYJbr3IDHd9ejldgAmb7T_UXOk0Yiaik0i_s0d5Hwl6ZEMgsvR-qfJsMkJz-7L9CkxvsDSQ4ZbrZed_6dsyR1Z1aAtiyjwk-GWvk6FO8wafulrdEJmjxu11n4zDuERdzlrokeucjB1U88Yz3xA2IpbyD4GOGJCLeL9qDZEcRgT8orZ_zXb7pLHKNDz3vKTjoh1zrdj7RTnyBUMBOnihICAvqkE54LAYnmwTS117xME_lA-sWHlbeFXbocg'); background-size: cover; background-position: center;"></div>
+<!-- SideNavBar (Shared Component) -->
+<nav class="bg-surface-container dark:bg-surface-container rounded-l-xl h-[85vh] my-auto right-0 border-l border-primary-light shadow-2xl shadow-[inset_-2px_0_10px_rgba(0,0,0,0.3)] fixed right-0 top-20 w-80 z-40 flex flex-col hidden md:flex">
+<div class="p-xl border-b border-primary-light/30">
+<div class="flex items-center gap-md mb-lg">
+<img alt="London Character Avatar" class="w-12 h-12 rounded-full border-2 border-brass-light object-cover" data-alt="A high-quality, illustrative avatar portrait of 'London', depicted as a scholarly, partner-like figure in a vintage travel context. Rendered in deep navy and brass tones, exuding a sense of deliberate craft." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlLh25im-EiqOt3hOoi90zvEhPgHPoHaKMfOiGHHguW3UugT_u_zo8QgbMOF--OEOH_so_ovtiLMEX9tK2loy0wOdEfdDklSsKaTTJY3-tx55ZOsPzy-7qKmEQs6XGg9qPPW-2KTjXBZxtULdbO1rPHR2IlH4UFoBg5n_HXFJ6Sbz0QScyLaJk0hiAc-gnSA51_YhdkD_ZJzxAmjeHMmalUOkfRDdAxohAfGZSA7QdAE5rhRfA0pLk"/>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface text-[24px] leading-tight">Postcard Digest</h2>
+<p class="font-label-mono text-label-mono text-on-surface-variant">Daily Correspondence</p>
+</div>
+</div>
+<button class="w-full bg-gradient-to-b from-brass-light to-brass-dark text-ink-charcoal font-label-mono text-label-mono uppercase py-md rounded shadow-[inset_0_1px_0_rgba(255,255,255,0.4)] hover:shadow-[0_0_15px_rgba(212,175,55,0.4)] transition-all flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">add</span>
+                New Entry
+            </button>
+</div>
+<ul class="flex-1 py-md flex flex-col gap-xs px-sm">
+<!-- Digest -->
+<li class="">
+<a class="flex items-center gap-md px-lg py-md text-on-surface-variant hover:bg-surface-bright hover:translate-x-[-4px] hover:rotate-1 transition-transform duration-300 rounded-l-lg" href="#">
+<span class="material-symbols-outlined">mark_as_unread</span>
+<span class="font-accent-script text-accent-script">Digest</span>
+</a>
+</li>
+<!-- Notifications (ACTIVE) -->
+<li class="">
+<a class="flex items-center gap-md px-lg py-md bg-parchment-deep text-ink-charcoal rounded-l-lg shadow-md hover:translate-x-[-4px] hover:rotate-1 transition-transform duration-300" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">history_edu</span>
+<span class="font-accent-script text-accent-script">Notifications</span>
+</a>
+</li>
+<!-- Summaries -->
+<li class="">
+<a class="flex items-center gap-md px-lg py-md text-on-surface-variant hover:bg-surface-bright hover:translate-x-[-4px] hover:rotate-1 transition-transform duration-300 rounded-l-lg" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="font-accent-script text-accent-script">Summaries</span>
+</a>
+</li>
+<!-- Notes -->
+<li class="">
+<a class="flex items-center gap-md px-lg py-md text-on-surface-variant hover:bg-surface-bright hover:translate-x-[-4px] hover:rotate-1 transition-transform duration-300 rounded-l-lg" href="#">
+<span class="material-symbols-outlined">edit_note</span>
+<span class="font-accent-script text-accent-script">Notes</span>
+</a>
+</li>
+</ul>
+</nav>
+<!-- Main Content Canvas -->
+<main class="md:pr-[352px] min-h-screen p-margin md:p-gutter max-w-[1280px] mx-auto">
+<header class="mb-3xl mt-xl">
+<h1 class="font-headline-lg text-headline-lg text-inverse-surface mb-sm">Notice Archive</h1>
+<p class="font-label-mono text-label-mono text-ink-muted uppercase tracking-widest flex items-center gap-sm">
+<span class="material-symbols-outlined text-[16px]">inbox</span>
+                Pending Review
+            </p>
+</header>
+<!-- Notification Stack Layout -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-xl relative">
+<!-- Telegram Card 1: Urgent -->
+<article class="bg-parchment-deep text-ink-charcoal rounded p-xl shadow-2xl relative overflow-hidden transform hover:-translate-y-1 hover:rotate-1 transition-all duration-300 border border-brass-dark/20 shadow-[inset_0_1px_0_rgba(255,255,255,0.6)]">
+<div class="absolute top-0 left-0 w-full h-full texture-overlay pointer-events-none opacity-50"></div>
+<!-- Cancellation Mark -->
+<div class="absolute top-lg right-lg transform rotate-12 opacity-80 z-10">
+<div class="stamp-border text-alert-rust font-label-mono text-label-mono text-[14px]">
+                        URGENT
+                    </div>
+</div>
+<div class="relative z-10 flex flex-col h-full">
+<div class="mb-lg">
+<span class="font-label-mono text-label-mono text-status-amber bg-tertiary-container/10 px-sm py-xs rounded border border-status-amber/30">#TEL-084A</span>
+</div>
+<h3 class="font-headline-md text-[24px] leading-tight mb-md text-ink-charcoal">Cartographic Shift Detected</h3>
+<p class="font-body-md text-body-md mb-xl flex-grow opacity-90">
+                        An anomaly has been recorded in the Western Atlas sector. Coordinates suggest immediate review is required before the ledger is sealed for the evening cycle.
+                    </p>
+<div class="flex items-center justify-between border-t border-ink-charcoal/20 pt-md mt-auto">
+<span class="font-label-mono text-[10px] uppercase tracking-wider opacity-70">Recvd: 14:02 GMT</span>
+<button class="font-label-mono text-[12px] uppercase text-alert-rust hover:text-ink-charcoal flex items-center gap-xs transition-colors">
+                            Acknowledge
+                            <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Telegram Card 2: System -->
+<article class="bg-parchment-deep text-ink-charcoal rounded p-xl shadow-2xl relative overflow-hidden transform hover:-translate-y-1 hover:-rotate-1 transition-all duration-300 border border-brass-dark/20 shadow-[inset_0_1px_0_rgba(255,255,255,0.6)] mt-xl md:mt-0">
+<div class="absolute top-0 left-0 w-full h-full texture-overlay pointer-events-none opacity-50"></div>
+<!-- Cancellation Mark -->
+<div class="absolute top-lg right-lg transform -rotate-6 opacity-70 z-10">
+<div class="stamp-border text-postal-blue font-label-mono text-label-mono text-[14px]">
+                        SYSTEM
+                    </div>
+</div>
+<div class="relative z-10 flex flex-col h-full">
+<div class="mb-lg">
+<span class="font-label-mono text-label-mono text-postal-blue bg-postal-blue/10 px-sm py-xs rounded border border-postal-blue/30">#SYS-009B</span>
+</div>
+<h3 class="font-headline-md text-[24px] leading-tight mb-md text-ink-charcoal">Ledger Synchronization</h3>
+<p class="font-body-md text-body-md mb-xl flex-grow opacity-90">
+                        The daily ledger has been successfully synchronized with the central archives. All recent annotations and marginalia are securely bound.
+                    </p>
+<div class="flex items-center justify-between border-t border-ink-charcoal/20 pt-md mt-auto">
+<span class="font-label-mono text-[10px] uppercase tracking-wider opacity-70">Recvd: 09:15 GMT</span>
+<button class="font-label-mono text-[12px] uppercase text-postal-blue hover:text-ink-charcoal flex items-center gap-xs transition-colors">
+                            Dismiss
+                            <span class="material-symbols-outlined text-[14px]">close</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+</main>
+</body></html>

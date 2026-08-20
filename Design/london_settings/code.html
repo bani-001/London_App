@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>London Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&amp;family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&amp;family=JetBrains+Mono:wght@400;500&amp;family=Caveat:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-card": "#1F2D4A",
+                      "inverse-primary": "#525e7a",
+                      "surface": "#131315",
+                      "postal-blue": "#2B3A67",
+                      "on-surface-variant": "#c5c6ce",
+                      "tertiary-fixed-dim": "#e8c086",
+                      "on-tertiary": "#432c00",
+                      "brass-dark": "#8A6D3B",
+                      "surface-dim": "#131315",
+                      "on-secondary-container": "#bbb5a7",
+                      "inverse-on-surface": "#303032",
+                      "on-surface": "#e4e2e4",
+                      "error-container": "#93000a",
+                      "surface-container": "#1f1f21",
+                      "parchment-deep": "#E8DCC4",
+                      "alert-rust": "#A63A2E",
+                      "on-tertiary-fixed-variant": "#5d4213",
+                      "on-secondary": "#333026",
+                      "on-tertiary-container": "#ab8853",
+                      "primary-container": "#1b2740",
+                      "on-error": "#690005",
+                      "surface-container-lowest": "#0e0e10",
+                      "surface-variant": "#353437",
+                      "on-secondary-fixed": "#1e1b13",
+                      "on-tertiary-fixed": "#281800",
+                      "on-primary-fixed": "#0f1b34",
+                      "on-primary-container": "#828eac",
+                      "surface-tint": "#bac6e6",
+                      "outline-variant": "#45474d",
+                      "surface-container-high": "#2a2a2c",
+                      "success-sage": "#3D6952",
+                      "error": "#ffb4ab",
+                      "tertiary-fixed": "#ffdeae",
+                      "tertiary": "#e8c086",
+                      "tertiary-container": "#372300",
+                      "on-primary": "#24304a",
+                      "outline": "#8f9098",
+                      "on-error-container": "#ffdad6",
+                      "secondary-fixed-dim": "#ccc6b8",
+                      "on-primary-fixed-variant": "#3b4761",
+                      "primary-dark": "#111A2C",
+                      "inverse-surface": "#e4e2e4",
+                      "primary-fixed": "#d8e2ff",
+                      "surface-bright": "#39393b",
+                      "primary-fixed-dim": "#bac6e6",
+                      "on-background": "#e4e2e4",
+                      "status-amber": "#C97D32",
+                      "primary": "#bac6e6",
+                      "on-secondary-fixed-variant": "#4a473c",
+                      "secondary-fixed": "#e9e2d3",
+                      "groove-teal": "#3A7580",
+                      "primary-light": "#243353",
+                      "ink-muted": "#8E9AA8",
+                      "background": "#131315",
+                      "surface-container-low": "#1b1b1d",
+                      "brass-light": "#D4AF37",
+                      "ink-charcoal": "#1A1A1E",
+                      "secondary": "#ccc6b8",
+                      "surface-container-highest": "#353437",
+                      "secondary-container": "#4a473c"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "md": "12px",
+                      "sm": "8px",
+                      "margin": "24px",
+                      "2xl": "32px",
+                      "lg": "16px",
+                      "gutter": "32px",
+                      "xl": "24px",
+                      "xs": "4px",
+                      "3xl": "48px"
+              },
+              "fontFamily": {
+                      "body-md": [
+                              "IBM Plex Sans"
+                      ],
+                      "headline-lg-mobile": [
+                              "Fraunces"
+                      ],
+                      "headline-md": [
+                              "Fraunces"
+                      ],
+                      "label-mono": [
+                              "JetBrains Mono"
+                      ],
+                      "headline-lg": [
+                              "Fraunces"
+                      ],
+                      "body-lg": [
+                              "IBM Plex Sans"
+                      ],
+                      "accent-script": [
+                              "Caveat"
+                      ],
+                      "display-hero": [
+                              "Fraunces"
+                      ]
+              },
+              "fontSize": {
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-mono": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "accent-script": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "display-hero": [
+                              "144px",
+                              {
+                                      "lineHeight": "160px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .floral-texture {
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23D4AF37' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+        .plaid-texture {
+            background-image: repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(43, 58, 103, 0.1) 10px, rgba(43, 58, 103, 0.1) 20px), repeating-linear-gradient(-45deg, transparent, transparent 10px, rgba(43, 58, 103, 0.1) 10px, rgba(43, 58, 103, 0.1) 20px);
+        }
+        
+        .brass-button {
+            background: linear-gradient(to bottom, theme('colors.brass-light'), theme('colors.brass-dark'));
+            border-top: 1px solid rgba(255, 255, 255, 0.5);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+            transition: all 0.2s ease;
+        }
+        .brass-button:hover {
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3), 0 0 15px rgba(212, 175, 55, 0.4), 0 4px 10px rgba(0,0,0,0.4);
+            transform: translateY(-2px);
+        }
+        
+        .sunken-panel {
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.5), inset 0 0 10px rgba(0,0,0,0.3);
+        }
+        
+        .card-lift {
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        .card-lift:hover {
+            transform: translateY(-4px) rotate(1deg);
+            box-shadow: 0 15px 30px -5px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-primary-dark text-on-surface min-h-screen floral-texture flex flex-col md:flex-row antialiased">
+<!-- Top App Bar (Mobile) / Side Nav (Desktop) Logic simplified for prompt constraints - focusing on the canvas and shared comp injection -->
+<!-- Desktop Side Nav (from JSON) -->
+<nav class="hidden md:flex bg-parchment-deep dark:bg-surface-container text-on-tertiary-container font-body-md text-body-md h-full w-64 left-0 shadow-[4px_0_15px_rgba(0,0,0,0.3)] bg-parchment-deep shadow-xl fixed left-0 top-0 z-40 pt-24 pb-8 flex-col">
+<div class="px-margin mb-8 text-center">
+<h1 class="font-accent-script text-accent-script text-on-tertiary">London</h1>
+<p class="font-label-mono text-label-mono text-on-tertiary/70 mt-1">Your Academic Guide</p>
+</div>
+<div class="px-md mb-8">
+<button class="brass-button w-full py-2 rounded font-headline-md text-[18px] text-ink-charcoal flex justify-center items-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">add</span>
+                New Entry
+            </button>
+</div>
+<ul class="flex-1 flex flex-col gap-2 px-md">
+<li>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-secondary-container hover:bg-secondary-container/20 hover:translate-x-1 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="map">map</span>
+                    Study Atlas
+                </a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-secondary-container hover:bg-secondary-container/20 hover:translate-x-1 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="terminal">terminal</span>
+                    Code Ledger
+                </a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-secondary-container hover:bg-secondary-container/20 hover:translate-x-1 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="auto_stories">auto_stories</span>
+                    Postcard Log
+                </a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-secondary-container hover:bg-secondary-container/20 hover:translate-x-1 transition-all duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+                    Travel Archive
+                </a>
+</li>
+</ul>
+<div class="mt-auto px-md">
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg bg-surface-card text-on-surface border-l-4 border-brass-light shadow-md rotate-1 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="settings" style="font-variation-settings: 'FILL' 1;">settings</span>
+                Settings
+            </a>
+</div>
+</nav>
+<!-- Top App Bar (Mobile) -->
+<header class="md:hidden bg-postal-blue dark:bg-primary-dark text-brass-light font-headline-md text-headline-md rounded-b-[40px] w-full top-0 border-b-2 border-brass-dark bg-postal-blue shadow-[0_10px_20px_rgba(0,0,0,0.5)] fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin h-20">
+<div class="font-headline-md text-headline-md text-brass-light italic tracking-tight">London</div>
+<div class="flex gap-4">
+<button class="text-on-surface-variant hover:text-brass-light hover:scale-105 transition-transform">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span>
+</button>
+<button class="text-on-surface-variant hover:text-brass-light hover:scale-105 transition-transform">
+<span class="material-symbols-outlined" data-icon="account_balance">account_balance</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 md:ml-64 pt-24 md:pt-margin px-margin md:px-gutter pb-32 md:pb-margin max-w-[1280px] mx-auto w-full relative z-10">
+<header class="mb-xl flex justify-between items-end border-b border-brass-dark/30 pb-4">
+<div>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-brass-light mb-1 shadow-sm">Command Configurations</h2>
+<p class="font-label-mono text-label-mono text-on-primary-container">SYSTEM CALIBRATION // LNDN-AI</p>
+</div>
+<div class="hidden md:flex items-center gap-3 bg-surface-card px-4 py-2 rounded-full border border-primary-light shadow-inner">
+<div class="w-3 h-3 rounded-full bg-success-sage animate-pulse"></div>
+<span class="font-label-mono text-label-mono text-on-surface">System Online</span>
+</div>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-xl">
+<!-- Left Column: Settings Categories -->
+<div class="lg:col-span-8 flex flex-col gap-xl">
+<!-- Category: Personality Intensity -->
+<section class="bg-surface-card rounded-xl p-lg md:p-xl border border-primary-light shadow-[0_10px_20px_rgba(0,0,0,0.4)] card-lift relative overflow-hidden group">
+<div class="absolute top-0 left-0 w-1 h-full bg-brass-light"></div>
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-brass-light text-3xl">psychology</span>
+<h3 class="font-headline-md text-[24px] text-on-surface">Personality Intensity</h3>
+</div>
+<div class="sunken-panel bg-primary-dark rounded-lg p-6 mb-4">
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Adjust the degree of academic rigor and conversational flourish in London's responses.</p>
+<div class="relative w-full h-2 bg-surface-variant rounded-full mt-8 mb-4">
+<!-- Slider Track Fill -->
+<div class="absolute top-0 left-0 h-full bg-brass-dark rounded-full" style="width: 65%;"></div>
+<!-- Slider Thumb -->
+<div class="absolute top-1/2 left-[65%] -translate-y-1/2 -translate-x-1/2 w-6 h-6 rounded-full bg-brass-light shadow-[0_0_10px_rgba(212,175,55,0.8)] cursor-pointer flex items-center justify-center border-2 border-primary-dark">
+<div class="w-2 h-2 rounded-full bg-ink-charcoal"></div>
+</div>
+</div>
+<div class="flex justify-between font-label-mono text-label-mono text-on-primary-container">
+<span>Utilitarian</span>
+<span>Balanced</span>
+<span>Theatrical</span>
+</div>
+</div>
+</section>
+<!-- Category: Connected Sources (Bento Layout) -->
+<section class="bg-surface-card rounded-xl p-lg md:p-xl border border-primary-light shadow-[0_10px_20px_rgba(0,0,0,0.4)] card-lift">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-brass-light text-3xl">cable</span>
+<h3 class="font-headline-md text-[24px] text-on-surface">Connected Archives</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- Source 1 -->
+<div class="sunken-panel bg-primary-dark rounded-lg p-4 flex flex-col items-center justify-center text-center gap-3 hover:bg-surface-variant transition-colors cursor-pointer group">
+<div class="w-12 h-12 rounded-full bg-surface-card border border-outline-variant flex items-center justify-center shadow-inner group-hover:border-brass-light transition-colors">
+<span class="material-symbols-outlined text-on-surface text-2xl group-hover:text-brass-light">code</span>
+</div>
+<div>
+<h4 class="font-body-md text-body-md text-on-surface font-semibold">GitHub</h4>
+<p class="font-label-mono text-label-mono text-success-sage mt-1">Connected</p>
+</div>
+</div>
+<!-- Source 2 -->
+<div class="sunken-panel bg-primary-dark rounded-lg p-4 flex flex-col items-center justify-center text-center gap-3 hover:bg-surface-variant transition-colors cursor-pointer group">
+<div class="w-12 h-12 rounded-full bg-surface-card border border-outline-variant flex items-center justify-center shadow-inner group-hover:border-brass-light transition-colors">
+<span class="material-symbols-outlined text-on-surface text-2xl group-hover:text-brass-light">terminal</span>
+</div>
+<div>
+<h4 class="font-body-md text-body-md text-on-surface font-semibold">LeetCode</h4>
+<p class="font-label-mono text-label-mono text-on-surface-variant mt-1">Inactive</p>
+</div>
+</div>
+<!-- Source 3 -->
+<div class="sunken-panel bg-primary-dark rounded-lg p-4 flex flex-col items-center justify-center text-center gap-3 hover:bg-surface-variant transition-colors cursor-pointer group">
+<div class="w-12 h-12 rounded-full bg-surface-card border border-outline-variant flex items-center justify-center shadow-inner group-hover:border-brass-light transition-colors">
+<span class="material-symbols-outlined text-on-surface text-2xl group-hover:text-brass-light">headphones</span>
+</div>
+<div>
+<h4 class="font-body-md text-body-md text-on-surface font-semibold">Spotify</h4>
+<p class="font-label-mono text-label-mono text-success-sage mt-1">Connected</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Category: Quiet Hours -->
+<section class="bg-surface-card rounded-xl p-lg md:p-xl border border-primary-light shadow-[0_10px_20px_rgba(0,0,0,0.4)] card-lift plaid-texture">
+<div class="flex items-center justify-between mb-6 bg-surface-card/80 p-2 rounded backdrop-blur-sm">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-brass-light text-3xl">nights_stay</span>
+<h3 class="font-headline-md text-[24px] text-on-surface">Quiet Hours</h3>
+</div>
+<!-- Toggle Switch -->
+<div class="relative w-12 h-6 rounded-full bg-primary-dark sunken-panel cursor-pointer flex items-center px-1">
+<div class="w-4 h-4 rounded-full bg-brass-light shadow-[0_0_5px_rgba(212,175,55,0.6)] transform translate-x-6 transition-transform"></div>
+</div>
+</div>
+<div class="bg-primary-dark/90 p-4 rounded-lg sunken-panel backdrop-blur-md">
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Suppress non-critical notifications and atmospheric chimes during focused study sessions.</p>
+<div class="flex gap-4 items-center">
+<div class="bg-surface-card px-4 py-2 rounded border border-outline-variant font-label-mono text-label-mono text-brass-light">22:00</div>
+<span class="text-on-surface-variant">to</span>
+<div class="bg-surface-card px-4 py-2 rounded border border-outline-variant font-label-mono text-label-mono text-brass-light">07:00</div>
+</div>
+</div>
+</section>
+<!-- Category: Interface -->
+<section class="bg-surface-card rounded-xl p-lg md:p-xl border border-primary-light shadow-[0_10px_20px_rgba(0,0,0,0.4)] card-lift">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-brass-light text-3xl">text_format</span>
+<h3 class="font-headline-md text-[24px] text-on-surface">Typography Rendering</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div class="sunken-panel bg-primary-dark rounded-lg p-6 border-2 border-brass-dark cursor-pointer relative">
+<div class="absolute top-2 right-2 text-brass-light">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<h4 class="font-headline-md text-[20px] text-brass-light mb-2">Fraunces</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Academic, romantic serif. Recommended for the tactile experience.</p>
+</div>
+<div class="sunken-panel bg-primary-dark rounded-lg p-6 border border-outline-variant hover:border-brass-dark/50 cursor-pointer transition-colors">
+<h4 class="font-body-md text-[20px] font-semibold text-on-surface mb-2">IBM Plex Sans</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Utilitarian sans-serif. Recommended for dense data telemetry.</p>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Avatar Dock -->
+<div class="lg:col-span-4">
+<div class="sticky top-32 flex flex-col items-center">
+<!-- Avatar Frame -->
+<div class="w-48 h-64 bg-surface-card rounded-t-full border-2 border-brass-dark shadow-[0_20px_40px_rgba(0,0,0,0.6)] relative overflow-hidden flex items-end justify-center group">
+<!-- Placeholder for an animated shader/avatar background -->
+<div class="absolute inset-0 bg-postal-blue/30 z-0"></div>
+<img class="w-full h-full object-cover z-10 opacity-80 mix-blend-luminosity group-hover:mix-blend-normal transition-all duration-500" data-alt="A detailed digital painting of an elegant female AI avatar named London. She has a scholarly, vintage appearance with subtle brass cybernetic details. High-key dramatic lighting highlights her features against a deep tactile navy background with subtle magnolia embossing. The mood is partner-like, romanticized, and intelligent." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrUyF_eAhmIaj6nCARmRSmkW7ugjBNYIj0q4MJ1n_RNo-LHBR_z-ubB5iVw2A_g-vzCFwzWH1jem6Flq4bG_m955-SCTbPz-pmO41vSpQOEVCkv_UHTWAi9jkwDv-Y2tDS_9Q8NSynQKnIh2DLsfnWsYXgLSFmzFK7PIllPFqoNakYgjQDyoYBCenJYfgWMa62wNAi9cyjscZvkAsNIA0AVEI8aQu_4eoYUm0geRW9pei5Ah_wtXDq"/>
+<!-- Brass Plaque -->
+<div class="absolute bottom-4 z-20 bg-primary-dark border border-brass-light px-4 py-1 rounded shadow-lg text-center">
+<span class="font-accent-script text-[20px] text-brass-light block leading-none">London</span>
+<span class="font-label-mono text-[10px] text-on-surface-variant uppercase tracking-widest">Active</span>
+</div>
+</div>
+<!-- Telemetry / Action Base -->
+<div class="w-full bg-surface-card mt-4 rounded-xl border border-primary-light p-6 shadow-xl relative z-20 sunken-panel">
+<p class="font-accent-script text-[20px] text-on-tertiary-container mb-4 text-center leading-tight">"I stand ready to adjust my parameters to suit your study preferences."</p>
+<div class="flex justify-center mt-6">
+<button class="brass-button px-6 py-2 rounded font-headline-md text-[18px] text-ink-charcoal w-full shadow-lg">
+                                Save Configurations
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Nav Bar (Mobile) -->
+<nav class="md:hidden bg-postal-blue/90 dark:bg-primary-dark/90 text-brass-light font-label-mono text-label-mono rounded-t-3xl w-full bottom-0 backdrop-blur-md border-t border-primary-light shadow-[0_-8px_24px_rgba(0,0,0,0.4)] fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3">
+<a class="flex flex-col items-center justify-center text-on-primary-container/70 p-2 hover:text-brass-light hover:drop-shadow-[0_0_8px_rgba(212,175,55,0.6)]" href="#">
+<span class="material-symbols-outlined" data-icon="public">public</span>
+            Atlas
+        </a>
+<a class="flex flex-col items-center justify-center text-on-primary-container/70 p-2 hover:text-brass-light hover:drop-shadow-[0_0_8px_rgba(212,175,55,0.6)]" href="#">
+<span class="material-symbols-outlined" data-icon="edit_note">edit_note</span>
+            Journal
+        </a>
+<a class="flex flex-col items-center justify-center text-on-primary-container/70 p-2 hover:text-brass-light hover:drop-shadow-[0_0_8px_rgba(212,175,55,0.6)]" href="#">
+<span class="material-symbols-outlined" data-icon="face_6">face_6</span>
+            London
+        </a>
+<a class="flex flex-col items-center justify-center text-on-primary-container/70 p-2 hover:text-brass-light hover:drop-shadow-[0_0_8px_rgba(212,175,55,0.6)]" href="#">
+<span class="material-symbols-outlined" data-icon="lock">lock</span>
+            Vault
+        </a>
+<a class="flex flex-col items-center justify-center bg-brass-dark text-ink-charcoal rounded-full px-6 py-2 shadow-[0_0_15px_#D4AF37] scale-90 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="settings" style="font-variation-settings: 'FILL' 1;">settings</span>
+            Settings
+        </a>
+</nav>
+</body></html>

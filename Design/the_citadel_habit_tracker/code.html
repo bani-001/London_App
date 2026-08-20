@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Citadel - Habit Tracker</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&amp;family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&amp;family=IBM+Plex+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed": "#d8e2ff",
+                    "surface-container-high": "#2a2a2c",
+                    "on-tertiary-container": "#ab8853",
+                    "on-error": "#690005",
+                    "surface-container-low": "#1b1b1d",
+                    "on-primary-container": "#828eac",
+                    "on-primary": "#24304a",
+                    "surface-bright": "#39393b",
+                    "surface": "#131315",
+                    "secondary-container": "#4a473c",
+                    "on-background": "#e4e2e4",
+                    "inverse-surface": "#e4e2e4",
+                    "surface-tint": "#bac6e6",
+                    "alert-rust": "#A63A2E",
+                    "secondary-fixed": "#e9e2d3",
+                    "brass-light": "#D4AF37",
+                    "ink-charcoal": "#1A1A1E",
+                    "on-secondary": "#333026",
+                    "on-primary-fixed": "#0f1b34",
+                    "inverse-on-surface": "#303032",
+                    "on-tertiary": "#432c00",
+                    "error-container": "#93000a",
+                    "on-tertiary-fixed-variant": "#5d4213",
+                    "secondary": "#ccc6b8",
+                    "brass-dark": "#8A6D3B",
+                    "status-amber": "#C97D32",
+                    "tertiary-container": "#372300",
+                    "parchment-deep": "#E8DCC4",
+                    "on-secondary-fixed-variant": "#4a473c",
+                    "primary-fixed-dim": "#bac6e6",
+                    "surface-variant": "#353437",
+                    "primary-dark": "#111A2C",
+                    "postal-blue": "#2B3A67",
+                    "primary-container": "#1b2740",
+                    "surface-container-highest": "#353437",
+                    "outline": "#8f9098",
+                    "groove-teal": "#3A7580",
+                    "on-surface-variant": "#c5c6ce",
+                    "tertiary": "#e8c086",
+                    "on-primary-fixed-variant": "#3b4761",
+                    "secondary-fixed-dim": "#ccc6b8",
+                    "background": "#131315",
+                    "surface-card": "#1F2D4A",
+                    "tertiary-fixed-dim": "#e8c086",
+                    "on-secondary-container": "#bbb5a7",
+                    "inverse-primary": "#525e7a",
+                    "on-surface": "#e4e2e4",
+                    "primary": "#bac6e6",
+                    "success-sage": "#3D6952",
+                    "on-tertiary-fixed": "#281800",
+                    "surface-container-lowest": "#0e0e10",
+                    "primary-light": "#243353",
+                    "outline-variant": "#45474d",
+                    "tertiary-fixed": "#ffdeae",
+                    "on-secondary-fixed": "#1e1b13",
+                    "surface-container": "#1f1f21",
+                    "ink-muted": "#8E9AA8",
+                    "error": "#ffb4ab",
+                    "on-error-container": "#ffdad6",
+                    "surface-dim": "#131315"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "md": "12px",
+                    "gutter": "32px",
+                    "3xl": "48px",
+                    "margin": "24px",
+                    "2xl": "32px",
+                    "xl": "24px",
+                    "xs": "4px",
+                    "lg": "16px",
+                    "sm": "8px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Fraunces"],
+                    "accent-script": ["Caveat"],
+                    "body-md": ["IBM Plex Sans"],
+                    "display-hero": ["Fraunces"],
+                    "label-mono": ["JetBrains Mono"],
+                    "body-lg": ["IBM Plex Sans"],
+                    "headline-lg": ["Fraunces"],
+                    "headline-lg-mobile": ["Fraunces"]
+            },
+            "fontSize": {
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "accent-script": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-hero": ["144px", {"lineHeight": "160px", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "label-mono": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>body {
+    background-color: #131315;
+    color: #e4e2e4
+    }
+.engraved-brass {
+    background: linear-gradient(180deg, #D4AF37 0%, #8A6D3B 100%);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 4px 6px rgba(0, 0, 0, 0.5)
+    }
+.sunken-panel {
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.8), 0 1px 0 rgba(255, 255, 255, 0.1)
+    }
+.brass-glow:hover {
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.4)
+    }
+.card-texture {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBqJBHLcy77fCOWJW8LSSQT4mpO84-YefJinmA_qHNkElIGyuanps56MJFY2Q2aM07nHM4JJYzuw5DYD4Cm66bT1FGiouysIWXLSlgPN6eb8MO9oa1Nqndxi6zKQ5mtkC1o4Jg0-AiJdq3ex5jKNL00LPounSrzE33HQOiLzitt_jlpe45xcxKVa0zySqLeza26Z4NhIzosSKLHOkAZpG1AUjkNSWM12t1WCbHPvo9DMBGAp8B0aJGD);
+    background-size: cover;
+    background-blend-mode: overlay
+    }
+.circular-gauge {
+    stroke-dasharray: 283;
+    stroke-dashoffset: 283;
+    transition: stroke-dashoffset 1s ease-in-out
+    }</style>
+</head>
+<body class="flex min-h-screen bg-background font-body-md overflow-x-hidden">
+<!-- SideNavBar (Desktop Only) -->
+<nav class="hidden md:flex flex-col h-screen py-gutter w-64 fixed left-0 top-0 border-r border-primary-light bg-primary-dark shadow-[4px_0_15px_rgba(0,0,0,0.4)] shadow-2xl z-40">
+<div class="px-gutter mb-xl flex items-center gap-md">
+<div class="w-10 h-10 rounded-full bg-surface-card border border-brass-light flex items-center justify-center overflow-hidden">
+<span class="material-symbols-outlined text-brass-light" style="font-variation-settings: 'FILL' 1;">person</span>
+</div>
+<div>
+<h2 class="font-accent-script text-accent-script text-brass-light">The Study</h2>
+<p class="font-label-mono text-label-mono text-on-primary-container opacity-80">Scholar-Developer</p>
+</div>
+</div>
+<div class="flex-1 px-sm space-y-sm">
+<a class="text-on-primary-container px-4 py-3 flex items-center gap-sm opacity-70 hover:bg-primary-light hover:text-brass-light transition-all duration-300 hover:translate-x-1 duration-200 rounded-md" href="#">
+<span class="material-symbols-outlined">menu_book</span>
+<span class="font-label-mono text-label-mono">The Archipelago</span>
+</a>
+<a class="bg-primary-container text-brass-light border-l-4 border-brass-light px-4 py-3 flex items-center gap-sm hover:translate-x-1 duration-200 rounded-r-md" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">water_drop</span>
+<span class="font-label-mono text-label-mono">The Citadel</span>
+</a>
+<a class="text-on-primary-container px-4 py-3 flex items-center gap-sm opacity-70 hover:bg-primary-light hover:text-brass-light transition-all duration-300 hover:translate-x-1 duration-200 rounded-md" href="#">
+<span class="material-symbols-outlined">terminal</span>
+<span class="font-label-mono text-label-mono">The Forge</span>
+</a>
+</div>
+<div class="px-gutter mb-xl">
+<button class="w-full engraved-brass text-ink-charcoal font-label-mono text-label-mono py-2 rounded-sm brass-glow transition-all flex items-center justify-center gap-sm">
+<span class="material-symbols-outlined text-[16px]">add</span>
+                New Entry
+            </button>
+</div>
+<div class="px-sm space-y-sm border-t border-primary-light pt-xl mx-sm">
+<a class="text-on-primary-container px-4 py-3 flex items-center gap-sm opacity-70 hover:bg-primary-light hover:text-brass-light transition-all duration-300 rounded-md" href="#">
+<span class="material-symbols-outlined">folder_open</span>
+<span class="font-label-mono text-label-mono">Archive</span>
+</a>
+<a class="text-on-primary-container px-4 py-3 flex items-center gap-sm opacity-70 hover:bg-primary-light hover:text-brass-light transition-all duration-300 rounded-md" href="#">
+<span class="material-symbols-outlined">tune</span>
+<span class="font-label-mono text-label-mono">Settings</span>
+</a>
+</div>
+</nav>
+<!-- Main Canvas -->
+<main class="flex-1 w-full md:ml-64 flex flex-col relative z-10 min-h-screen">
+<!-- TopAppBar -->
+<header class="bg-primary-dark dark:bg-primary-dark border-b border-primary-light shadow-md shadow-[0_4px_10px_rgba(0,0,0,0.5)] z-50 flex justify-between items-center w-full px-gutter h-16 sticky top-0">
+<div class="flex items-center gap-md">
+<button class="md:hidden text-brass-light hover:brightness-110 transition-all">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-bold text-brass-light tracking-tight hidden md:block">Command Center</h1>
+</div>
+<div class="flex items-center gap-margin">
+<div class="relative sunken-panel bg-surface-container-low rounded-sm flex items-center px-sm w-48 md:w-64 border border-outline-variant">
+<span class="material-symbols-outlined text-ink-muted text-[18px]">search</span>
+<input class="bg-transparent border-none text-on-surface font-label-mono text-label-mono focus:ring-0 w-full placeholder-ink-muted h-8" placeholder="Search archives..." type="text"/>
+</div>
+<div class="flex items-center gap-sm">
+<button class="text-on-primary-container opacity-80 hover:text-brass-light hover:brightness-110 transition-all hover:scale-95 duration-150 ease-in-out p-1">
+<span class="material-symbols-outlined">history</span>
+</button>
+<button class="text-on-primary-container opacity-80 hover:text-brass-light hover:brightness-110 transition-all hover:scale-95 duration-150 ease-in-out p-1">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Content Area -->
+<div class="p-margin md:p-gutter max-w-[1280px] mx-auto w-full relative">
+<!-- Page Header -->
+<div class="flex justify-between items-end mb-3xl border-b border-primary-light pb-sm">
+<div>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-brass-light">The Citadel</h2>
+<p class="font-accent-script text-accent-script text-on-primary-container opacity-80 mt-xs">Apothecary &amp; Fortitude</p>
+</div>
+<!-- Fortitude Streak -->
+<div class="flex flex-col items-center bg-surface-card p-sm rounded-sm border border-primary-light shadow-lg hover:-translate-y-1 hover:rotate-1 transition-all duration-300">
+<span class="material-symbols-outlined text-alert-rust" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+<span class="font-label-mono text-label-mono text-brass-light mt-1">Day 42</span>
+</div>
+</div>
+<!-- Dashboard Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-margin">
+<!-- Main Vitality Gauges (Bento Left) -->
+<div class="md:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-margin">
+<!-- Hydration Card -->
+<div class="bg-surface-card border border-primary-light rounded-sm p-lg shadow-[0_8px_20px_rgba(0,0,0,0.6)] relative overflow-hidden group hover:-translate-y-1 transition-transform duration-300 card-texture" data-alt="A dark navy leather texture with debossed botanical floral patterns, subtle low-angle lighting highlighting the intricate organic lines against a deeply shadowed vintage background.">
+<div class="absolute inset-0 bg-primary-dark opacity-80"></div>
+<div class="relative z-10 flex flex-col items-center">
+<h3 class="font-headline-md text-[24px] text-brass-light mb-sm flex items-center gap-xs">
+<span class="material-symbols-outlined text-postal-blue">water_drop</span>
+                                Hydration
+                            </h3>
+<div class="relative w-32 h-32 flex items-center justify-center my-md">
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 100 100">
+<circle class="sunken-panel" cx="50" cy="50" fill="none" r="45" stroke="#111A2C" stroke-width="8"></circle>
+<circle class="circular-gauge" cx="50" cy="50" fill="none" r="45" stroke="#2B3A67" stroke-linecap="round" stroke-width="8" style="stroke-dashoffset: 70;"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="font-label-mono text-label-mono text-on-surface">64 / 90 oz</span>
+</div>
+</div>
+<div class="flex gap-2 mt-sm">
+<button class="w-8 h-8 rounded-full border border-brass-light flex items-center justify-center text-brass-light hover:bg-brass-light hover:text-ink-charcoal transition-colors">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Sleep Card -->
+<div class="bg-surface-card border border-primary-light rounded-sm p-lg shadow-[0_8px_20px_rgba(0,0,0,0.6)] relative overflow-hidden group hover:-translate-y-1 transition-transform duration-300 card-texture" data-alt="A dark woodgrain texture typical of an antique apothecary cabinet, rich mahogany tones with subtle vertical striations and deep shadows, exuding a scholarly, historical mood.">
+<div class="absolute inset-0 bg-primary-dark opacity-85"></div>
+<div class="relative z-10 flex flex-col items-center">
+<h3 class="font-headline-md text-[24px] text-brass-light mb-sm flex items-center gap-xs">
+<span class="material-symbols-outlined text-parchment-deep opacity-70">bedtime</span>
+                                Slumber
+                            </h3>
+<div class="relative w-32 h-32 flex items-center justify-center my-md">
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 100 100">
+<circle class="sunken-panel" cx="50" cy="50" fill="none" r="45" stroke="#111A2C" stroke-width="8"></circle>
+<circle class="circular-gauge" cx="50" cy="50" fill="none" r="45" stroke="#ccc6b8" stroke-linecap="round" stroke-width="8" style="stroke-dashoffset: 40;"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="font-label-mono text-label-mono text-on-surface">7.2 / 8 hrs</span>
+</div>
+</div>
+<div class="w-full sunken-panel bg-surface p-2 mt-sm flex justify-between items-center rounded-sm border border-outline-variant">
+<span class="font-label-mono text-[10px] text-ink-muted">Quality</span>
+<div class="flex text-brass-light text-[14px]">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Meditation Card (Full Width in Subgrid) -->
+<div class="md:col-span-2 bg-surface-card border border-primary-light rounded-sm p-lg shadow-[0_8px_20px_rgba(0,0,0,0.6)] relative overflow-hidden group hover:-translate-y-1 transition-transform duration-300">
+<div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-lg">
+<div class="flex items-center gap-md">
+<div class="w-16 h-16 rounded-full border border-success-sage flex items-center justify-center bg-primary-dark sunken-panel">
+<span class="material-symbols-outlined text-success-sage text-[32px]">self_improvement</span>
+</div>
+<div>
+<h3 class="font-headline-md text-[24px] text-brass-light">Centering</h3>
+<p class="font-accent-script text-accent-script text-on-primary-container opacity-80">20 min target</p>
+</div>
+</div>
+<div class="flex gap-sm">
+<!-- Stamps -->
+<div class="w-10 h-10 border border-success-sage rounded-sm flex items-center justify-center opacity-30 transform rotate-[-5deg]">
+<span class="material-symbols-outlined text-success-sage">spa</span>
+</div>
+<div class="w-10 h-10 border border-success-sage rounded-sm flex items-center justify-center transform rotate-[2deg]">
+<span class="material-symbols-outlined text-success-sage" style="font-variation-settings: 'FILL' 1;">spa</span>
+</div>
+<div class="w-10 h-10 border border-success-sage rounded-sm flex items-center justify-center transform rotate-[-1deg]">
+<span class="material-symbols-outlined text-success-sage" style="font-variation-settings: 'FILL' 1;">spa</span>
+</div>
+<button class="w-10 h-10 border border-brass-light rounded-sm flex items-center justify-center text-brass-light hover:bg-brass-light hover:text-ink-charcoal transition-colors">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Logbook (Right Column) -->
+<div class="md:col-span-4 flex flex-col gap-margin">
+<div class="bg-parchment-deep rounded-sm p-lg shadow-lg border border-[#D0C0A0] relative overflow-hidden text-ink-charcoal">
+<div class="absolute inset-0 bg-[url('placeholder')] opacity-20 mix-blend-multiply" data-alt="A subtle vintage parchment texture with faint, illegible cursive handwriting and faded circular postal stamps in dark ink, providing a historical documentary feel to the background."></div>
+<div class="relative z-10">
+<div class="flex justify-between items-center mb-md border-b border-ink-muted pb-sm">
+<h3 class="font-headline-md text-[20px]">Daily Log</h3>
+<span class="font-label-mono text-[10px]">Nov 14, 1894</span>
+</div>
+<div class="space-y-md font-accent-script text-[20px] leading-tight">
+<div class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-[16px] mt-1 opacity-60">edit</span>
+<p>Felt remarkably focused after morning tea. The fog outside seems to aid concentration.</p>
+</div>
+<div class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-[16px] mt-1 opacity-60">edit</span>
+<p>Slight ache in the shoulder from prolonged posture at the drafting table.</p>
+</div>
+</div>
+<button class="mt-lg font-label-mono text-[10px] text-primary-dark uppercase tracking-widest border-b border-primary-dark hover:text-brass-dark transition-colors">
+                                + Inscribe Note
+                            </button>
+</div>
+</div>
+<!-- Micro-Habits List -->
+<div class="bg-surface-card border border-primary-light rounded-sm p-md shadow-[0_4px_10px_rgba(0,0,0,0.5)]">
+<h4 class="font-label-mono text-label-mono text-on-primary-container mb-sm uppercase tracking-widest">Minor Rites</h4>
+<ul class="space-y-2">
+<li class="flex items-center gap-sm bg-primary-dark p-2 rounded-sm border border-outline-variant">
+<input class="form-checkbox bg-surface border-outline text-brass-light rounded-sm focus:ring-brass-light focus:ring-offset-primary-dark h-4 w-4" type="checkbox"/>
+<span class="font-body-md text-[14px]">Read 10 pages</span>
+</li>
+<li class="flex items-center gap-sm bg-primary-dark p-2 rounded-sm border border-outline-variant opacity-60">
+<input checked="" class="form-checkbox bg-surface border-outline text-brass-light rounded-sm focus:ring-brass-light focus:ring-offset-primary-dark h-4 w-4" type="checkbox"/>
+<span class="font-body-md text-[14px] line-through text-on-surface-variant">Stretching routine</span>
+</li>
+<li class="flex items-center gap-sm bg-primary-dark p-2 rounded-sm border border-outline-variant">
+<input class="form-checkbox bg-surface border-outline text-brass-light rounded-sm focus:ring-brass-light focus:ring-offset-primary-dark h-4 w-4" type="checkbox"/>
+<span class="font-body-md text-[14px]">No screens after dusk</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full bg-primary-dark border-t border-primary-light z-50 shadow-[0_-4px_10px_rgba(0,0,0,0.5)]">
+<div class="flex justify-around items-center h-16">
+<a class="flex flex-col items-center justify-center w-full h-full text-on-primary-container opacity-70" href="#">
+<span class="material-symbols-outlined">menu_book</span>
+</a>
+<a class="flex flex-col items-center justify-center w-full h-full text-brass-light border-t-2 border-brass-light -mt-[2px] bg-primary-container" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">water_drop</span>
+</a>
+<a class="flex flex-col items-center justify-center w-full h-full text-on-primary-container opacity-70" href="#">
+<span class="material-symbols-outlined">terminal</span>
+</a>
+</div>
+</nav>
+<script>
+        // Simple animation trigger for gauges on load
+        document.addEventListener('DOMContentLoaded', () => {
+            setTimeout(() => {
+                const gauges = document.querySelectorAll('.circular-gauge');
+                gauges.forEach(gauge => {
+                    // Force reflow
+                    void gauge.offsetWidth;
+                    // Actual values are set in inline styles, this just ensures transition happens
+                });
+            }, 100);
+        });
+    </script>
+</body></html>

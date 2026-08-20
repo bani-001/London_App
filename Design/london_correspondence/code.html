@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>London Command Center - Correspondence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400&amp;family=Fraunces:wght@600&amp;family=JetBrains+Mono:wght@500&amp;family=Caveat:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-card": "#1F2D4A",
+                        "inverse-primary": "#525e7a",
+                        "surface": "#131315",
+                        "postal-blue": "#2B3A67",
+                        "on-surface-variant": "#c5c6ce",
+                        "tertiary-fixed-dim": "#e8c086",
+                        "on-tertiary": "#432c00",
+                        "brass-dark": "#8A6D3B",
+                        "surface-dim": "#131315",
+                        "on-secondary-container": "#bbb5a7",
+                        "inverse-on-surface": "#303032",
+                        "on-surface": "#e4e2e4",
+                        "error-container": "#93000a",
+                        "surface-container": "#1f1f21",
+                        "parchment-deep": "#E8DCC4",
+                        "alert-rust": "#A63A2E",
+                        "on-tertiary-fixed-variant": "#5d4213",
+                        "on-secondary": "#333026",
+                        "on-tertiary-container": "#ab8853",
+                        "primary-container": "#1b2740",
+                        "on-error": "#690005",
+                        "surface-container-lowest": "#0e0e10",
+                        "surface-variant": "#353437",
+                        "on-secondary-fixed": "#1e1b13",
+                        "on-tertiary-fixed": "#281800",
+                        "on-primary-fixed": "#0f1b34",
+                        "on-primary-container": "#828eac",
+                        "surface-tint": "#bac6e6",
+                        "outline-variant": "#45474d",
+                        "surface-container-high": "#2a2a2c",
+                        "success-sage": "#3D6952",
+                        "error": "#ffb4ab",
+                        "tertiary-fixed": "#ffdeae",
+                        "tertiary": "#e8c086",
+                        "tertiary-container": "#372300",
+                        "on-primary": "#24304a",
+                        "outline": "#8f9098",
+                        "on-error-container": "#ffdad6",
+                        "secondary-fixed-dim": "#ccc6b8",
+                        "on-primary-fixed-variant": "#3b4761",
+                        "primary-dark": "#111A2C",
+                        "inverse-surface": "#e4e2e4",
+                        "primary-fixed": "#d8e2ff",
+                        "surface-bright": "#39393b",
+                        "primary-fixed-dim": "#bac6e6",
+                        "on-background": "#e4e2e4",
+                        "status-amber": "#C97D32",
+                        "primary": "#bac6e6",
+                        "on-secondary-fixed-variant": "#4a473c",
+                        "secondary-fixed": "#e9e2d3",
+                        "groove-teal": "#3A7580",
+                        "primary-light": "#243353",
+                        "ink-muted": "#8E9AA8",
+                        "background": "#131315",
+                        "surface-container-low": "#1b1b1d",
+                        "brass-light": "#D4AF37",
+                        "ink-charcoal": "#1A1A1E",
+                        "secondary": "#ccc6b8",
+                        "surface-container-highest": "#353437",
+                        "secondary-container": "#4a473c"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "12px",
+                        "sm": "8px",
+                        "margin": "24px",
+                        "2xl": "32px",
+                        "lg": "16px",
+                        "gutter": "32px",
+                        "xl": "24px",
+                        "xs": "4px",
+                        "3xl": "48px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["IBM Plex Sans"],
+                        "headline-lg-mobile": ["Fraunces"],
+                        "headline-md": ["Fraunces"],
+                        "label-mono": ["JetBrains Mono"],
+                        "headline-lg": ["Fraunces"],
+                        "body-lg": ["IBM Plex Sans"],
+                        "accent-script": ["Caveat"],
+                        "display-hero": ["Fraunces"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "label-mono": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "headline-lg": ["48px", { "lineHeight": "56px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "accent-script": ["24px", { "lineHeight": "32px", "fontWeight": "500" }],
+                        "display-hero": ["144px", { "lineHeight": "160px", "letterSpacing": "-0.02em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .vintage-bg {
+            background-color: theme('colors.primary-dark');
+            background-image: radial-gradient(circle at center, rgba(36,51,83,0.3) 0%, transparent 100%),
+                              linear-gradient(rgba(17,26,44,0.9), rgba(17,26,44,0.9));
+            background-size: cover;
+        }
+        
+        .postcard-shadow {
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.1);
+        }
+
+        .postcard-stack {
+            transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+        }
+
+        .postcard-stack:hover {
+            transform: translateY(-4px) rotate(1deg);
+        }
+
+        .wax-seal {
+            background: linear-gradient(135deg, theme('colors.alert-rust'), #7a2a22);
+            box-shadow: inset 0 2px 4px rgba(255,255,255,0.2), 0 4px 8px rgba(0,0,0,0.4);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #5a1a15;
+        }
+
+        .cancellation-stamp {
+            border: 2px dashed theme('colors.primary-light');
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0.6;
+            transform: rotate(-15deg);
+        }
+
+        .input-sunken {
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.3);
+            background-color: theme('colors.surface-container');
+            border: 1px solid theme('colors.outline-variant');
+        }
+
+        .brass-button {
+            background: linear-gradient(to bottom, theme('colors.brass-light'), theme('colors.brass-dark'));
+            box-shadow: inset 0 1px 0 rgba(255,255,255,0.4), 0 4px 6px rgba(0,0,0,0.3);
+            transition: all 0.2s ease;
+        }
+
+        .brass-button:hover {
+            box-shadow: inset 0 1px 0 rgba(255,255,255,0.4), 0 6px 12px rgba(212,175,55,0.3);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body class="vintage-bg text-on-surface min-h-screen overflow-x-hidden font-body-md relative">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin h-20 rounded-b-[40px] border-b-2 border-brass-dark bg-postal-blue shadow-[0_10px_20px_rgba(0,0,0,0.5)]">
+<div class="font-headline-md text-headline-md text-brass-light italic tracking-tight">London</div>
+<div class="flex items-center space-x-lg text-brass-light">
+<span class="material-symbols-outlined hover:text-brass-light hover:scale-105 transition-transform cursor-pointer">history_edu</span>
+<span class="material-symbols-outlined hover:text-brass-light hover:scale-105 transition-transform cursor-pointer">account_balance</span>
+</div>
+</header>
+<!-- SideNavBar (Desktop) -->
+<nav class="hidden md:flex fixed left-0 top-0 h-full z-40 pt-24 pb-8 flex-col w-64 shadow-[4px_0_15px_rgba(0,0,0,0.3)] bg-parchment-deep text-on-tertiary-container font-body-md shadow-xl">
+<div class="px-margin mb-8">
+<div class="w-16 h-16 rounded-full bg-surface-card mb-sm overflow-hidden border-2 border-brass-light">
+<img class="w-full h-full object-cover" data-alt="A small, stylized digital avatar portrait of 'London', an AI companion represented by a glowing brass astrolabe against a deep navy blue background. The style is detailed, vintage skeuomorphism combined with modern lighting effects. The lighting highlights the intricate brass details. The mood is academic and sophisticated." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7XNRFhnoa4ersu5gJdCkFgufpe9iEBZa6_jhN9yTjU_7Yh02GGZKTg1_H2aw-aJ-WKqJf3UOfhFnK357oV-ZTkeGnpx0FHBNUvbcZNymeMno8FW1i8dkM9x7eLgZfo4o7xv14maWyteCJ9HA2qe99VE5RWIBMMZUPQuxNrZbqCWhCEASXyWNvRiFA25gsaq-USt9UxAfmW5Aui_vxpPbz1H98e0YdatR-P3lAujPBPPdg6veRoA69"/>
+</div>
+<div class="font-headline-md text-headline-md text-on-tertiary-container">London</div>
+<div class="font-label-mono text-label-mono text-on-tertiary-container opacity-70">Your Academic Guide</div>
+</div>
+<div class="flex-1 px-sm space-y-sm">
+<a class="flex items-center px-lg py-sm rounded-lg text-on-secondary-container hover:bg-secondary-container/20 hover:translate-x-1 transition-all duration-300" href="#">
+<span class="material-symbols-outlined mr-sm">map</span>
+                Study Atlas
+            </a>
+<a class="flex items-center px-lg py-sm rounded-lg text-on-secondary-container hover:bg-secondary-container/20 hover:translate-x-1 transition-all duration-300" href="#">
+<span class="material-symbols-outlined mr-sm">terminal</span>
+                Code Ledger
+            </a>
+<a class="flex items-center px-lg py-sm rounded-lg bg-surface-card text-on-surface border-l-4 border-brass-light shadow-md hover:translate-x-1 transition-all duration-300" href="#">
+<span class="material-symbols-outlined mr-sm">auto_stories</span>
+                Postcard Log
+            </a>
+<a class="flex items-center px-lg py-sm rounded-lg text-on-secondary-container hover:bg-secondary-container/20 hover:translate-x-1 transition-all duration-300" href="#">
+<span class="material-symbols-outlined mr-sm">explore</span>
+                Travel Archive
+            </a>
+</div>
+<div class="px-margin mt-auto">
+<button class="w-full brass-button text-ink-charcoal font-headline-md text-body-md py-sm rounded-md mb-lg">
+                New Entry
+            </button>
+<a class="flex items-center px-lg py-sm rounded-lg text-on-secondary-container hover:bg-secondary-container/20 hover:translate-x-1 transition-all duration-300" href="#">
+<span class="material-symbols-outlined mr-sm">settings</span>
+                Settings
+            </a>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="pt-24 pb-24 md:pl-64 md:pb-0 px-margin min-h-screen relative overflow-hidden">
+<!-- Floral Background Overlay -->
+<div class="absolute inset-0 pointer-events-none opacity-10" data-alt="A seamless, repeating background texture featuring intricate, vintage botanical illustrations of magnolia flowers and leaves. The illustration style is reminiscent of 19th-century scientific drawings, rendered in dark, muted tones suitable for a sophisticated, deep navy blue background. The mood is historic and elegant." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA1zp7WgdUaxUOoOPpXWFYj8JRqxBwiMkNJCcW_S3VwM0FVSw5gHWfGsVUeX9KpsYGn_2MgspTq0m56StOjsyA5QCs-oID2q2Zjz9SOhrLibfbVBVKAhLwCBEh89OtXYC2yS8NfbuleIABBqVEWXxAFywIsRDiwLHE0RlHarw7F-NvnKNBkWVCbO7MZYWThUrvKJsWHtuQUlaxp-Y4kaHtZVY2StU7Iv49xabrAUgvgse3kmZuAb6S_')"></div>
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-gutter mt-lg relative z-10">
+<!-- Mail Sorting Desk (Inbox List) -->
+<div class="md:col-span-4 lg:col-span-3 flex flex-col space-y-md">
+<div class="flex items-center justify-between mb-sm">
+<h1 class="font-headline-lg text-headline-lg text-parchment-deep">Incoming</h1>
+<span class="material-symbols-outlined text-brass-light">mail</span>
+</div>
+<!-- Postcard Item 1 (Active/Selected) -->
+<div class="bg-parchment-deep text-ink-charcoal p-md rounded-lg postcard-shadow postcard-stack relative cursor-pointer border-l-4 border-brass-light transform -rotate-1">
+<div class="absolute -right-2 -top-2 w-8 h-8 wax-seal z-10">
+<span class="material-symbols-outlined text-white text-[16px]">priority_high</span>
+</div>
+<div class="flex justify-between items-start mb-2">
+<div class="font-label-mono text-label-mono text-ink-muted">14 Nov 1888</div>
+<div class="w-10 h-10 cancellation-stamp">
+<span class="font-label-mono text-[10px] text-primary-light">LDN</span>
+</div>
+</div>
+<h3 class="font-headline-md text-body-lg mb-1">Cartographic Updates</h3>
+<p class="font-body-md text-body-md text-ink-charcoal line-clamp-2 opacity-80">The new meridian alignments have been processed. Anomalies detected in Sector 4.</p>
+</div>
+<!-- Postcard Item 2 -->
+<div class="bg-surface-card text-on-surface p-md rounded-lg postcard-shadow postcard-stack relative cursor-pointer border border-primary-light opacity-80 hover:opacity-100">
+<div class="flex justify-between items-start mb-2">
+<div class="font-label-mono text-label-mono text-primary">12 Nov 1888</div>
+</div>
+<h3 class="font-headline-md text-body-lg mb-1 text-surface-tint">Spectral Analysis</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Review of the latest spectral readings from the observatory. Please advise on variance.</p>
+</div>
+<!-- Postcard Item 3 -->
+<div class="bg-surface-card text-on-surface p-md rounded-lg postcard-shadow postcard-stack relative cursor-pointer border border-primary-light opacity-80 hover:opacity-100">
+<div class="flex justify-between items-start mb-2">
+<div class="font-label-mono text-label-mono text-primary">10 Nov 1888</div>
+<div class="w-8 h-8 cancellation-stamp border-outline-variant">
+<span class="font-label-mono text-[8px] text-outline-variant">PRIS</span>
+</div>
+</div>
+<h3 class="font-headline-md text-body-lg mb-1 text-surface-tint">Translation Complete</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">The encoded missive from the Parisian contact has been deciphered.</p>
+</div>
+</div>
+<!-- Main Reading Pane -->
+<div class="md:col-span-8 lg:col-span-9">
+<div class="bg-parchment-deep rounded-xl postcard-shadow p-xl lg:p-3xl min-h-[600px] relative overflow-hidden flex flex-col">
+<!-- Texture Overlay for Parchment -->
+<div class="absolute inset-0 pointer-events-none opacity-20 mix-blend-multiply" data-alt="A high-resolution texture of aged, yellowed parchment paper. It features subtle grain, mild creases, and irregular fiber patterns typical of historical documents. The tone is warm beige and light brown, suitable for an authentic vintage aesthetic without overwhelming text placed on top." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDsv_yB95g-ZmagiPEZW8buYy_Dj1k0_U13spnNBpvlz1JI01VMi5enEuZ3bqc-oHUVYlU7Q0L6Xx2trCh0TfJNe6k88SoM53BrOpN-UrnvsMULuHCo9-NFdwzvMudVai5B2TZmSWWnj_neL_XVdIISCNw-e0SDfHYUmQHE_x181iiBjRWDcHCGWGp2f9V65F1d9MkLvbvbTXrRUGz57ZpzzMBfyU162pSaF-26ovj_tAUrNPiIgv8e')"></div>
+<!-- Header Area -->
+<div class="flex justify-between items-start mb-xl relative z-10 border-b border-brass-dark/30 pb-lg">
+<div>
+<div class="flex items-center space-x-sm mb-sm">
+<span class="bg-alert-rust text-white font-label-mono text-[10px] px-2 py-1 rounded-sm tracking-wider uppercase">Priority Dispatch</span>
+<span class="font-label-mono text-label-mono text-ink-muted">Ref: LND-88-A</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-ink-charcoal">Cartographic Updates</h2>
+</div>
+<div class="flex flex-col items-end">
+<div class="w-16 h-16 cancellation-stamp border-alert-rust opacity-40 mb-2 transform rotate-12">
+<div class="text-center">
+<span class="font-label-mono text-[8px] text-alert-rust block">RECEIVED</span>
+<span class="font-headline-md text-[14px] text-alert-rust">14 NOV</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Content Area -->
+<div class="relative z-10 flex-grow grid grid-cols-1 lg:grid-cols-3 gap-xl">
+<!-- Formal Text -->
+<div class="lg:col-span-2 font-body-md text-body-lg text-ink-charcoal space-y-md leading-relaxed">
+<p>To the Command Center,</p>
+<p>The recent recalibration of the longitudinal scopes has yielded unexpected results. While the primary meridian remains stable, we are detecting significant anomalies in the cartographic projections for Sector 4.</p>
+<p>It appears the topographical data received during the last telemetry burst is corrupted or indicates a rapid shifting of the underlying geography. I recommend immediate suspension of all physical routing through this coordinate block until a secondary survey can be completed.</p>
+<div class="mt-lg p-md border border-outline-variant bg-surface-container-lowest/5 rounded-md font-label-mono text-label-mono text-ink-charcoal">
+                                &gt; SYSTEM LOG: DATA ANOMALY DETECTED<br/>
+                                &gt; VAR: SECTOR_4_TOPOGRAPHY<br/>
+                                &gt; STATUS: UNSTABLE
+                            </div>
+</div>
+<!-- Handwritten Notes (London's Margin) -->
+<div class="lg:col-span-1 pl-lg border-l border-brass-dark/20 flex flex-col space-y-lg">
+<div class="font-accent-script text-accent-script text-on-tertiary-fixed-variant transform -rotate-2">
+                                "The variance is troubling. I've cross-referenced with the 1886 survey, and this isn't a simple drift. The landscape itself is responding to the new resonance frequencies. We need to deploy a drone." - L.
+                            </div>
+<!-- Telemetry Inset -->
+<div class="input-sunken p-sm rounded-md mt-auto">
+<div class="font-label-mono text-[10px] text-on-surface-variant mb-1 uppercase tracking-widest">Resonance Levels</div>
+<div class="w-full bg-surface-variant h-2 rounded-full overflow-hidden">
+<div class="bg-alert-rust h-full w-[85%]"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Actions -->
+<div class="mt-xl pt-lg border-t border-brass-dark/20 flex justify-end space-x-md relative z-10">
+<button class="px-lg py-sm font-label-mono text-label-mono text-ink-charcoal border border-brass-dark rounded-md hover:bg-brass-dark/10 transition-colors">
+                            Archive
+                        </button>
+<button class="brass-button px-xl py-sm font-headline-md text-body-md text-ink-charcoal rounded-md">
+                            Draft Response
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 rounded-t-3xl backdrop-blur-md border-t border-primary-light bg-postal-blue/90 shadow-[0_-8px_24px_rgba(0,0,0,0.4)]">
+<a class="flex flex-col items-center justify-center text-on-primary-container/70 p-2 hover:text-brass-light hover:drop-shadow-[0_0_8px_rgba(212,175,55,0.6)]" href="#">
+<span class="material-symbols-outlined">public</span>
+<span class="font-label-mono text-[10px] mt-1">Atlas</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-brass-dark text-ink-charcoal rounded-full px-6 py-2 shadow-[0_0_15px_#D4AF37] scale-90 transition-all" href="#">
+<span class="material-symbols-outlined">edit_note</span>
+<span class="font-label-mono text-[10px] mt-1">Journal</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-primary-container/70 p-2 hover:text-brass-light hover:drop-shadow-[0_0_8px_rgba(212,175,55,0.6)]" href="#">
+<span class="material-symbols-outlined">face_6</span>
+<span class="font-label-mono text-[10px] mt-1">London</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-primary-container/70 p-2 hover:text-brass-light hover:drop-shadow-[0_0_8px_rgba(212,175,55,0.6)]" href="#">
+<span class="material-symbols-outlined">lock</span>
+<span class="font-label-mono text-[10px] mt-1">Vault</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-primary-container/70 p-2 hover:text-brass-light hover:drop-shadow-[0_0_8px_rgba(212,175,55,0.6)]" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-mono text-[10px] mt-1">Settings</span>
+</a>
+</nav>
+</body></html>

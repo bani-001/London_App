@@ -1,0 +1,150 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 40% 7%;
+    --foreground: 220 15% 90%;
+    --card: 220 35% 15%;
+    --card-foreground: 220 15% 90%;
+    --popover: 220 35% 15%;
+    --popover-foreground: 220 15% 90%;
+    --primary: 42 60% 55%;
+    --primary-foreground: 220 40% 7%;
+    --secondary: 38 25% 65%;
+    --secondary-foreground: 220 40% 7%;
+    --muted: 220 20% 25%;
+    --muted-foreground: 215 15% 65%;
+    --accent: 42 60% 55%;
+    --accent-foreground: 220 40% 7%;
+    --destructive: 6 60% 45%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 25% 25%;
+    --input: 220 25% 20%;
+    --ring: 42 60% 55%;
+  }
+
+  body {
+    background-color: #111A2C;
+    color: #e4e2e4;
+    font-family: var(--font-ibm-plex), 'IBM Plex Sans', sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Tactical & Skeuomorphic Classes from Stitch */
+
+.parchment-texture {
+  background-color: #E8DCC4;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.06'/%3E%3C/svg%3E");
+}
+
+.floral-texture {
+  background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3z' fill='%23D4AF37' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.plaid-texture {
+  background-image: repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(43, 58, 103, 0.15) 10px, rgba(43, 58, 103, 0.15) 20px), repeating-linear-gradient(-45deg, transparent, transparent 10px, rgba(43, 58, 103, 0.15) 10px, rgba(43, 58, 103, 0.15) 20px);
+}
+
+.brass-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #8A6D3B 100%);
+}
+
+.brass-button {
+  background: linear-gradient(to bottom, #D4AF37, #8A6D3B);
+  border-top: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3), 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+  color: #1A1A1E;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.brass-button:hover {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 0 16px rgba(212, 175, 55, 0.45), 0 6px 12px rgba(0,0,0,0.4);
+  transform: translateY(-2px);
+}
+
+.brass-button:active {
+  transform: translateY(1px);
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.4);
+}
+
+.card-lift {
+  transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.card-lift:hover {
+  transform: translateY(-4px) rotate(0.5deg);
+  box-shadow: 0 15px 30px -5px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.sunken-panel, .input-inset {
+  box-shadow: inset 0 2px 5px rgba(0,0,0,0.7), 0 1px 0 rgba(255,255,255,0.05);
+}
+
+.bevel-top {
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.15), 0 8px 16px rgba(0,0,0,0.5);
+}
+
+.enamel-plaque {
+  background: linear-gradient(135deg, #A63A2E, #690005);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.5), inset 0 2px 2px rgba(255,255,255,0.2), inset 0 -2px 2px rgba(0,0,0,0.4);
+  border: 1px solid #D4AF37;
+}
+
+.wax-seal {
+  background: linear-gradient(135deg, #A63A2E, #7a2a22);
+  box-shadow: inset 0 2px 4px rgba(255,255,255,0.2), 0 4px 8px rgba(0,0,0,0.5);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #5a1a15;
+}
+
+.cancellation-stamp {
+  border: 2px dashed #3b4761;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.7;
+  transform: rotate(-12deg);
+}
+
+.vinyl-grooves {
+  background: repeating-radial-gradient(
+    circle at center,
+    rgba(0, 0, 0, 0.4) 0px,
+    rgba(0, 0, 0, 0.5) 1px,
+    rgba(0, 0, 0, 0.3) 2px,
+    rgba(0, 0, 0, 0.4) 3px
+  );
+}
+
+.spin-slow {
+  animation: spin 6s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Custom Vintage Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #111A2C;
+  border-left: 1px solid #243353;
+}
+::-webkit-scrollbar-thumb {
+  background: #243353;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3b4761;
+}

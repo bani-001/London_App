@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>London - Summaries</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;family=Caveat:wght@400..700&amp;family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#432c00",
+                        "secondary": "#ccc6b8",
+                        "brass-light": "#D4AF37",
+                        "primary-container": "#1b2740",
+                        "background": "#131315",
+                        "outline-variant": "#45474d",
+                        "on-secondary-fixed": "#1e1b13",
+                        "error-container": "#93000a",
+                        "secondary-fixed-dim": "#ccc6b8",
+                        "primary-fixed-dim": "#bac6e6",
+                        "on-tertiary-fixed-variant": "#5d4213",
+                        "on-primary": "#24304a",
+                        "inverse-surface": "#e4e2e4",
+                        "alert-rust": "#A63A2E",
+                        "primary-dark": "#111A2C",
+                        "on-primary-container": "#828eac",
+                        "on-error": "#690005",
+                        "surface-container-highest": "#353437",
+                        "on-secondary-fixed-variant": "#4a473c",
+                        "on-primary-fixed": "#0f1b34",
+                        "inverse-primary": "#525e7a",
+                        "surface-container": "#1f1f21",
+                        "surface-variant": "#353437",
+                        "primary-light": "#243353",
+                        "secondary-container": "#4a473c",
+                        "brass-dark": "#8A6D3B",
+                        "error": "#ffb4ab",
+                        "on-background": "#e4e2e4",
+                        "secondary-fixed": "#e9e2d3",
+                        "ink-charcoal": "#1A1A1E",
+                        "surface-dim": "#131315",
+                        "on-secondary": "#333026",
+                        "ink-muted": "#8E9AA8",
+                        "tertiary-container": "#372300",
+                        "parchment-deep": "#E8DCC4",
+                        "outline": "#8f9098",
+                        "on-error-container": "#ffdad6",
+                        "tertiary-fixed": "#ffdeae",
+                        "surface-container-lowest": "#0e0e10",
+                        "success-sage": "#3D6952",
+                        "inverse-on-surface": "#303032",
+                        "primary-fixed": "#d8e2ff",
+                        "on-tertiary-container": "#ab8853",
+                        "surface": "#131315",
+                        "tertiary-fixed-dim": "#e8c086",
+                        "tertiary": "#e8c086",
+                        "surface-card": "#1F2D4A",
+                        "surface-container-low": "#1b1b1d",
+                        "postal-blue": "#2B3A67",
+                        "on-secondary-container": "#bbb5a7",
+                        "primary": "#bac6e6",
+                        "surface-bright": "#39393b",
+                        "on-tertiary-fixed": "#281800",
+                        "on-surface": "#e4e2e4",
+                        "status-amber": "#C97D32",
+                        "surface-container-high": "#2a2a2c",
+                        "on-primary-fixed-variant": "#3b4761",
+                        "groove-teal": "#3A7580",
+                        "on-surface-variant": "#c5c6ce",
+                        "surface-tint": "#bac6e6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "24px",
+                        "3xl": "48px",
+                        "md": "12px",
+                        "sm": "8px",
+                        "xs": "4px",
+                        "lg": "16px",
+                        "2xl": "32px",
+                        "margin": "24px",
+                        "gutter": "32px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Fraunces"],
+                        "display-hero": ["Fraunces"],
+                        "headline-lg-mobile": ["Fraunces"],
+                        "label-mono": ["JetBrains Mono"],
+                        "accent-script": ["Caveat"],
+                        "body-md": ["IBM Plex Sans"],
+                        "body-lg": ["IBM Plex Sans"],
+                        "headline-lg": ["Fraunces"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "display-hero": ["144px", { "lineHeight": "160px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "label-mono": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "accent-script": ["24px", { "lineHeight": "32px", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg": ["48px", { "lineHeight": "56px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .texture-parchment {
+            background-color: #E8DCC4;
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100' height='100' filter='url(%23noise)' opacity='0.08'/%3E%3C/svg%3E");
+        }
+        .texture-floral-dark {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23243353' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        .brass-gradient {
+            background: linear-gradient(135deg, #D4AF37 0%, #8A6D3B 100%);
+        }
+        .brass-glow {
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+        }
+        .engraved-shadow {
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.5), 0 1px 0 rgba(255,255,255,0.1);
+        }
+        .card-bevel {
+            box-shadow: inset 0 1px 0 rgba(255,255,255,0.1), 0 10px 20px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen font-body-md overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center max-w-full px-margin bg-primary-dark dark:bg-primary-dark rounded-b-full px-12 pt-4 pb-8 border-b-2 border-brass-dark shadow-[0_10px_30px_rgba(0,0,0,0.5)] shadow-2xl hidden md:flex">
+<div class="flex items-center gap-margin">
+<h1 class="font-display-hero text-headline-lg text-brass-light drop-shadow-md">London</h1>
+<nav class="flex gap-lg">
+<a class="font-headline-md text-headline-md uppercase tracking-widest text-on-primary-container opacity-70 hover:opacity-100 transition-opacity hover:text-brass-light hover:scale-105 transition-transform scale-95 duration-200 ease-in-out" href="#">Atlas</a>
+<a class="font-headline-md text-headline-md uppercase tracking-widest text-on-primary-container opacity-70 hover:opacity-100 transition-opacity hover:text-brass-light hover:scale-105 transition-transform scale-95 duration-200 ease-in-out" href="#">Ledger</a>
+<a class="font-headline-md text-headline-md uppercase tracking-widest text-on-primary-container opacity-70 hover:opacity-100 transition-opacity hover:text-brass-light hover:scale-105 transition-transform scale-95 duration-200 ease-in-out" href="#">Deck</a>
+<a class="font-headline-md text-headline-md uppercase tracking-widest text-on-primary-container opacity-70 hover:opacity-100 transition-opacity hover:text-brass-light hover:scale-105 transition-transform scale-95 duration-200 ease-in-out" href="#">Archives</a>
+</nav>
+</div>
+<div class="flex gap-md">
+<button class="text-brass-light dark:text-brass-light hover:scale-105 transition-transform"><span class="material-symbols-outlined">settings</span></button>
+<button class="text-brass-light dark:text-brass-light hover:scale-105 transition-transform"><span class="material-symbols-outlined">mail</span></button>
+</div>
+</header>
+<!-- SideNavBar -->
+<nav class="fixed right-0 top-20 w-80 z-40 flex flex-col bg-surface-container dark:bg-surface-container rounded-l-xl h-[870px] my-auto right-0 border-l border-primary-light shadow-[inset_-2px_0_10px_rgba(0,0,0,0.3)] shadow-2xl hidden md:flex">
+<div class="p-margin flex flex-col items-center border-b border-primary-light/30">
+<div class="w-16 h-16 rounded-full overflow-hidden mb-sm border-2 border-brass-light brass-glow">
+<img class="w-full h-full object-cover" data-alt="A distinguished, vintage-style illustration of a gentleman scholar avatar, deep rich colors, reminiscent of an old master portrait, subtle brass lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAojXlAiga8--Im3PugfBWfqcpKo5MqLiZpgsH8eBcyuMLIc8jAdHmgOcIEo4T10RNwTOynON3TT9o0VHiHc9YmiWs-ray3pEiSDFC9D2s85P09RQDQf0WacZ3ZfknQI-GaOPcpiNCsIWJ7XgFHjBvvtX98jjbw4-ryxVsx_Zq7THSd7EDESs_V_5y40kmj5hpR7CZ5-9WUFSH4rHwR-t3iscgo93CqNiLUCgLzU6wz53HAZCvhgDr4"/>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Postcard Digest</h2>
+<p class="font-accent-script text-accent-script text-on-secondary-container dark:text-on-secondary-container">Daily Correspondence</p>
+</div>
+<ul class="flex-1 py-lg flex flex-col gap-sm px-sm">
+<li>
+<a class="flex items-center gap-md px-lg py-md text-on-surface-variant hover:bg-surface-bright hover:translate-x-[-4px] transition-transform duration-300 hover:rotate-1 font-headline-md" href="#">
+<span class="material-symbols-outlined">mark_as_unread</span>
+                    Digest
+                </a>
+</li>
+<li>
+<a class="flex items-center gap-md px-lg py-md text-on-surface-variant hover:bg-surface-bright hover:translate-x-[-4px] transition-transform duration-300 hover:rotate-1 font-headline-md" href="#">
+<span class="material-symbols-outlined">history_edu</span>
+                    Notifications
+                </a>
+</li>
+<li>
+<a class="flex items-center gap-md px-lg py-md bg-parchment-deep text-ink-charcoal rounded-l-lg shadow-md font-headline-md" href="#">
+<span class="material-symbols-outlined text-ink-charcoal">description</span>
+                    Summaries
+                </a>
+</li>
+<li>
+<a class="flex items-center gap-md px-lg py-md text-on-surface-variant hover:bg-surface-bright hover:translate-x-[-4px] transition-transform duration-300 hover:rotate-1 font-headline-md" href="#">
+<span class="material-symbols-outlined">edit_note</span>
+                    Notes
+                </a>
+</li>
+</ul>
+<div class="p-margin">
+<button class="w-full brass-gradient text-ink-charcoal font-headline-md py-sm rounded border-t border-white/20 brass-glow hover:-translate-y-1 transition-transform flex items-center justify-center gap-sm shadow-lg">
+<span class="material-symbols-outlined">add</span>
+                New Entry
+            </button>
+</div>
+</nav>
+<!-- BottomNavBar (Mobile) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-center pb-safe bg-primary-container dark:bg-primary-container rounded-full mb-6 mx-auto max-w-md border border-brass-dark/30 shadow-[0_0_20px_rgba(212,175,55,0.2)] md:hidden">
+<div class="flex justify-around w-full px-lg py-sm">
+<a class="flex flex-col items-center text-on-primary-container p-3 hover:bg-primary-light rounded-full transition-all" href="#">
+<span class="material-symbols-outlined">map</span>
+<span class="font-label-mono text-label-mono uppercase mt-xs">Atlas</span>
+</a>
+<a class="flex flex-col items-center text-on-primary-container p-3 hover:bg-primary-light rounded-full transition-all" href="#">
+<span class="material-symbols-outlined">task_alt</span>
+<span class="font-label-mono text-label-mono uppercase mt-xs">Ledger</span>
+</a>
+<a class="flex flex-col items-center bg-brass-dark text-ink-charcoal rounded-full p-3 scale-110 shadow-lg" href="#">
+<span class="material-symbols-outlined text-ink-charcoal">layers</span>
+<span class="font-label-mono text-label-mono uppercase mt-xs">Deck</span>
+</a>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="pt-3xl md:pt-48 pb-3xl md:pr-[340px] px-lg md:px-gutter max-w-[1280px] mx-auto min-h-screen flex flex-col md:flex-row gap-gutter">
+<!-- Left Pane: Intelligence Folders -->
+<section class="w-full md:w-1/3 flex flex-col gap-lg">
+<div class="flex items-center justify-between mb-sm">
+<h2 class="font-headline-md text-headline-md text-inverse-surface">Intelligence Folders</h2>
+<span class="material-symbols-outlined text-brass-light">folder_special</span>
+</div>
+<!-- Search Bar -->
+<div class="relative w-full mb-md">
+<span class="material-symbols-outlined absolute left-sm top-1/2 -translate-y-1/2 text-ink-muted">search</span>
+<input class="w-full bg-primary-dark border-none rounded-lg py-sm pl-xl pr-sm text-on-surface font-label-mono text-label-mono engraved-shadow focus:ring-1 focus:ring-brass-light placeholder-ink-muted" placeholder="Search archives..." type="text"/>
+</div>
+<!-- Folder List -->
+<div class="flex flex-col gap-md">
+<!-- Active Folder -->
+<button class="w-full text-left bg-surface-card texture-floral-dark p-lg rounded-lg border border-brass-light/50 card-bevel flex flex-col gap-xs hover:-translate-y-1 transition-transform relative overflow-hidden group">
+<div class="absolute top-0 left-0 w-1 h-full brass-gradient"></div>
+<div class="flex justify-between items-start">
+<span class="font-label-mono text-label-mono text-brass-light uppercase">Code: Alpha-9</span>
+<span class="w-3 h-3 rounded-full bg-alert-rust shadow-[0_0_8px_rgba(166,58,46,0.8)]" title="High Priority"></span>
+</div>
+<h3 class="font-headline-md text-body-lg text-on-surface mt-sm">Operation: Midnight Sun</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 mt-xs">Analysis of recent European market fluctuations and their impact on continental shipping routes.</p>
+<div class="mt-sm flex gap-xs">
+<span class="px-sm py-xs bg-primary-dark rounded text-label-mono font-label-mono text-ink-muted text-[10px]">Geopolitics</span>
+<span class="px-sm py-xs bg-primary-dark rounded text-label-mono font-label-mono text-ink-muted text-[10px]">Trade</span>
+</div>
+</button>
+<!-- Inactive Folder 1 -->
+<button class="w-full text-left bg-surface-container-high p-lg rounded-lg border border-primary-light/30 card-bevel flex flex-col gap-xs hover:bg-surface-card hover:-translate-y-1 transition-all">
+<div class="flex justify-between items-start">
+<span class="font-label-mono text-label-mono text-ink-muted uppercase">Code: Beta-4</span>
+<span class="w-3 h-3 rounded-full bg-status-amber shadow-[0_0_8px_rgba(201,125,50,0.6)]" title="Medium Priority"></span>
+</div>
+<h3 class="font-headline-md text-body-lg text-on-surface mt-sm opacity-80">Silk Road Initiative</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 mt-xs opacity-70">Quarterly review of infrastructure investments across Central Asian corridors.</p>
+</button>
+<!-- Inactive Folder 2 -->
+<button class="w-full text-left bg-surface-container-high p-lg rounded-lg border border-primary-light/30 card-bevel flex flex-col gap-xs hover:bg-surface-card hover:-translate-y-1 transition-all">
+<div class="flex justify-between items-start">
+<span class="font-label-mono text-label-mono text-ink-muted uppercase">Code: Gamma-1</span>
+<span class="w-3 h-3 rounded-full bg-success-sage shadow-[0_0_8px_rgba(61,105,82,0.6)]" title="Low Priority"></span>
+</div>
+<h3 class="font-headline-md text-body-lg text-on-surface mt-sm opacity-80">Tech Sector Synthesis</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 mt-xs opacity-70">Emerging technologies in the maritime shipping industry and potential disruptors.</p>
+</button>
+</div>
+</section>
+<!-- Right Pane: Parchment Report -->
+<section class="w-full md:w-2/3">
+<div class="texture-parchment w-full min-h-[800px] rounded-xl shadow-2xl p-xl md:p-3xl relative overflow-hidden text-ink-charcoal flex flex-col">
+<!-- Report Header -->
+<div class="border-b-2 border-ink-charcoal/20 pb-lg mb-xl flex justify-between items-end">
+<div>
+<p class="font-label-mono text-label-mono text-ink-charcoal/60 uppercase tracking-widest mb-xs">Executive Briefing // 18.10.2023</p>
+<h2 class="font-display-hero text-[40px] leading-[48px] text-ink-charcoal tracking-tight">Operation: Midnight Sun</h2>
+</div>
+<div class="flex flex-col items-end">
+<div class="w-12 h-12 rounded-full bg-alert-rust flex items-center justify-center shadow-lg border-2 border-parchment-deep mb-sm transform rotate-12">
+<span class="material-symbols-outlined text-parchment-deep">local_fire_department</span>
+</div>
+<span class="font-label-mono text-label-mono font-bold text-alert-rust uppercase">Top Secret</span>
+</div>
+</div>
+<!-- Report Content -->
+<div class="flex-1 font-body-lg text-body-lg text-ink-charcoal/90 leading-relaxed space-y-lg relative">
+<p>Recent analysis indicates a significant shift in continental trade routes, primarily driven by unexpected market fluctuations in the Northern European sector. This briefing synthesizes the core intel gathered over the past 72 hours.</p>
+<!-- Key Takeaways -->
+<div class="bg-black/5 p-lg rounded-lg border-l-4 border-alert-rust my-xl">
+<h3 class="font-headline-md text-[24px] mb-md flex items-center gap-sm">
+<span class="material-symbols-outlined">fact_check</span>
+                            Key Takeaways
+                        </h3>
+<ul class="space-y-sm list-none font-body-md">
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-alert-rust text-sm mt-1">play_arrow</span>
+<span><strong>Route Alpha</strong> compromised by tariff changes; redirecting 30% of traffic to Route Beta.</span>
+</li>
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-alert-rust text-sm mt-1">play_arrow</span>
+<span>Local asset "Osprey" confirms secondary infrastructure delays at primary hubs.</span>
+</li>
+<li class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-alert-rust text-sm mt-1">play_arrow</span>
+<span>Recommendation: Immediate reassessment of Q4 logistics budget to absorb projected 12% cost increase.</span>
+</li>
+</ul>
+</div>
+<p>The secondary effect of these delays is a bottleneck at primary dispatch centers. We advise preparing contingency ledgers immediately. Further observation of the geopolitical climate in the Baltic region is mandatory.</p>
+<!-- AI Annotation (London) -->
+<div class="absolute right-0 top-1/3 max-w-[200px] transform rotate-[-3deg] text-alert-rust opacity-80 pointer-events-none hidden lg:block">
+<span class="font-accent-script text-accent-script text-2xl leading-tight">
+                            Watch the Baltic situation closely. Osprey's intel has been reliable, but I sense a diversion. - L.
+                        </span>
+<svg class="absolute -left-8 top-4 w-12 h-12 text-alert-rust opacity-50" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M10 19l-7-7m0 0l7-7m-7 7h18" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+</div>
+<!-- Report Footer / Seal -->
+<div class="mt-3xl pt-lg border-t border-ink-charcoal/10 flex justify-between items-center">
+<p class="font-label-mono text-label-mono text-ink-charcoal/50">End of Report // Compiled by London Core</p>
+<div class="w-16 h-16 rounded-full border-4 border-brass-dark/30 flex items-center justify-center opacity-40 transform -rotate-15">
+<span class="font-display-hero text-2xl text-brass-dark">L</span>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="mt-lg flex justify-end gap-md">
+<button class="px-lg py-sm font-label-mono text-label-mono uppercase border border-primary-light text-on-surface rounded hover:bg-surface-container-high transition-colors">Archive</button>
+<button class="px-lg py-sm font-label-mono text-label-mono uppercase brass-gradient text-ink-charcoal rounded shadow-lg hover:-translate-y-1 transition-transform brass-glow flex items-center gap-xs">
+<span class="material-symbols-outlined text-sm">print</span>
+                    Print Brief
+                </button>
+</div>
+</section>
+</main>
+</body></html>

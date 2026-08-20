@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Unified Task Ledger</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&amp;family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&amp;family=IBM+Plex+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#ab8853",
+                        "surface": "#131315",
+                        "surface-container-high": "#2a2a2c",
+                        "surface-container": "#1f1f21",
+                        "surface-bright": "#39393b",
+                        "on-error": "#690005",
+                        "alert-rust": "#A63A2E",
+                        "brass-light": "#D4AF37",
+                        "surface-container-highest": "#353437",
+                        "outline": "#8f9098",
+                        "on-primary-fixed-variant": "#3b4761",
+                        "primary-dark": "#111A2C",
+                        "brass-dark": "#8A6D3B",
+                        "on-tertiary": "#432c00",
+                        "on-secondary-container": "#bbb5a7",
+                        "primary-container": "#1b2740",
+                        "background": "#131315",
+                        "tertiary-fixed": "#ffdeae",
+                        "on-tertiary-fixed-variant": "#5d4213",
+                        "secondary": "#ccc6b8",
+                        "on-secondary-fixed": "#1e1b13",
+                        "secondary-fixed": "#e9e2d3",
+                        "surface-container-lowest": "#0e0e10",
+                        "on-primary": "#24304a",
+                        "primary": "#bac6e6",
+                        "surface-container-low": "#1b1b1d",
+                        "primary-fixed": "#d8e2ff",
+                        "primary-fixed-dim": "#bac6e6",
+                        "parchment-deep": "#E8DCC4",
+                        "tertiary-fixed-dim": "#e8c086",
+                        "on-secondary-fixed-variant": "#4a473c",
+                        "primary-light": "#243353",
+                        "surface-tint": "#bac6e6",
+                        "tertiary": "#e8c086",
+                        "status-amber": "#C97D32",
+                        "error": "#ffb4ab",
+                        "inverse-surface": "#e4e2e4",
+                        "on-primary-fixed": "#0f1b34",
+                        "on-background": "#e4e2e4",
+                        "on-surface-variant": "#c5c6ce",
+                        "surface-dim": "#131315",
+                        "on-tertiary-fixed": "#281800",
+                        "secondary-container": "#4a473c",
+                        "inverse-primary": "#525e7a",
+                        "surface-card": "#1F2D4A",
+                        "on-surface": "#e4e2e4",
+                        "surface-variant": "#353437",
+                        "error-container": "#93000a",
+                        "groove-teal": "#3A7580",
+                        "tertiary-container": "#372300",
+                        "success-sage": "#3D6952",
+                        "on-primary-container": "#828eac",
+                        "ink-muted": "#8E9AA8",
+                        "on-error-container": "#ffdad6",
+                        "postal-blue": "#2B3A67",
+                        "inverse-on-surface": "#303032",
+                        "ink-charcoal": "#1A1A1E",
+                        "outline-variant": "#45474d",
+                        "on-secondary": "#333026",
+                        "secondary-fixed-dim": "#ccc6b8"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "3xl": "48px",
+                        "margin": "24px",
+                        "xl": "24px",
+                        "lg": "16px",
+                        "gutter": "32px",
+                        "xs": "4px",
+                        "sm": "8px",
+                        "md": "12px",
+                        "2xl": "32px"
+                    },
+                    "fontFamily": {
+                        "display-hero": ["Fraunces"],
+                        "label-mono": ["JetBrains Mono"],
+                        "headline-lg": ["Fraunces"],
+                        "headline-md": ["Fraunces"],
+                        "accent-script": ["Caveat"],
+                        "body-md": ["IBM Plex Sans"],
+                        "body-lg": ["IBM Plex Sans"],
+                        "headline-lg-mobile": ["Fraunces"]
+                    },
+                    "fontSize": {
+                        "display-hero": ["144px", { "lineHeight": "160px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "label-mono": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "headline-lg": ["48px", { "lineHeight": "56px", "fontWeight": "600" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "accent-script": ["24px", { "lineHeight": "32px", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "600" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>body {
+    background-color: theme("colors.primary-dark");
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuC150IEH63pq5qfR1XOKpbOKXtRiPOkLZ0_RqFI1HgP5rVkOguwHHxR9jEYc0rNuyJLpFKdJF-sTMqq0NTDQQKoAT1brEYXJrf4XDBuBVjmzW7H5Yq2jgIAsmq3ocoU6Hggtb_YPJApHdPAGBvae3fOFSoo5sfpdJTYWjSGRddr2rRlG7sTUy1wEhLpiWra05WVQD_B69FUVU_SGlAPl6te0Tu92Vtl8IkF728wyG_mJqx-VAbQARc5);
+    background-blend-mode: overlay;
+    opacity: 0.95;
+    color: theme("colors.on-surface");
+    min-height: 100vh;
+    margin: 0;
+    overflow-x: hidden
+    }
+.brass-bevel {
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 4px 6px rgba(0, 0, 0, 0.3)
+    }
+.brass-glow:hover {
+    box-shadow: 0 0 15px theme("colors.brass-light"), inset 0 1px 0 rgba(255, 255, 255, 0.4)
+    }
+.sunken-field {
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.5)
+    }
+.card-lift {
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s ease
+    }
+.card-lift:hover {
+    transform: translatey(-4px) rotate(1deg);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.1)
+    }
+/* Hide scrollbar for cleanlyness */
+::-webkit-scrollbar {
+    width: 8px
+    }
+::-webkit-scrollbar-track {
+    background: theme("colors.primary-dark")
+    }
+::-webkit-scrollbar-thumb {
+    background: theme("colors.primary-light");
+    border-radius: 4px
+    }</style>
+</head>
+<body class="font-body-md text-body-md antialiased pt-[100px] pb-safe flex" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBDHjiH0u7yD3tw7lyar2bM6Y8w2rWH28o864rASEJ8dLS31QEzE2qy_fu1h9Q5etHSzLncKZ9lP0NLv8nx5e2fCycEP4TT-vVMSu8PSyfBrHgjoYACyAOf9aw9b3xXoXUbqyGcrm2LDhevjghA1UrjTk5WS8AIHDoH6w8gOTfsYWr0ZSCKSaD6SNvMfeNs8Gte5UvTFmO9Cdpy2E1XMGVFJeE8vaor4Cu5llhL7-EWcN7ZoHGju9Oi'); background-size: cover; background-attachment: fixed; background-blend-mode: multiply; background-color: #111A2C; opacity: 1;">
+<!-- TopAppBar -->
+<nav class="fixed top-0 left-0 w-full z-50 flex justify-between items-center max-w-full px-margin bg-primary-dark dark:bg-primary-dark rounded-b-full pt-4 pb-8 border-b-2 border-brass-dark shadow-[0_10px_30px_rgba(0,0,0,0.5)] shadow-2xl">
+<div class="flex items-center gap-6">
+<h1 class="drop-shadow-md tracking-widest uppercase">
+<img alt="London Logo" class="h-12 w-auto rounded-md shadow-md border border-brass-dark" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCN9hepTlt2VcECrwghCoEgRxXSM7PV-Eiiwhfdite5B47lovjUoTFDFb4eNviYyOGjrRXbAT4NpPTN-XND-G4DgzpAec1Ig0Q_c7PpNAOPe01Jg3gh6rhxyJ8mIpsuASGwcLX8DUYLIcsvwMTqVZAK54igmDj_vYS3xDTElqu7N4ewq18atiUcsKC-mlZ7MWvtoiiJK3FRtnL8fm-ne8TxhfVIPfmQPkrpIIfIYU05UwTRZkL1xb22"/>
+</h1>
+<div class="hidden md:flex gap-4">
+<a class="text-on-primary-container opacity-70 hover:opacity-100 transition-opacity hover:text-brass-light hover:scale-105 transition-transform scale-95 duration-200 ease-in-out font-headline-md text-headline-md uppercase tracking-widest text-sm" href="#">Atlas</a>
+<a class="text-brass-light border-b-2 border-brass-light pb-1 hover:text-brass-light hover:scale-105 transition-transform scale-95 duration-200 ease-in-out font-headline-md text-headline-md uppercase tracking-widest text-sm" href="#">Ledger</a>
+<a class="text-on-primary-container opacity-70 hover:opacity-100 transition-opacity hover:text-brass-light hover:scale-105 transition-transform scale-95 duration-200 ease-in-out font-headline-md text-headline-md uppercase tracking-widest text-sm" href="#">Deck</a>
+<a class="text-on-primary-container opacity-70 hover:opacity-100 transition-opacity hover:text-brass-light hover:scale-105 transition-transform scale-95 duration-200 ease-in-out font-headline-md text-headline-md uppercase tracking-widest text-sm" href="#">Archives</a>
+</div>
+</div>
+<div class="flex items-center gap-4 text-brass-light dark:text-brass-light">
+<button class="hover:text-brass-light hover:scale-105 transition-transform scale-95 duration-200 ease-in-out">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">settings</span>
+</button>
+<button class="hover:text-brass-light hover:scale-105 transition-transform scale-95 duration-200 ease-in-out">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">mail</span>
+</button>
+</div>
+</nav>
+<!-- Main Layout Grid -->
+<main class="flex-grow flex justify-center w-full max-w-[1280px] mx-auto px-margin md:px-xl lg:px-gutter gap-gutter mt-xl">
+<!-- Left Content: Task Ledger -->
+<section class="flex-1 max-w-4xl">
+<header class="mb-lg flex justify-between items-end border-b border-primary-light pb-sm">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Captain's Logbook</h2>
+<p class="font-accent-script text-accent-script text-on-secondary-container">Unified Task Registry</p>
+</div>
+<div class="font-label-mono text-label-mono text-ink-muted bg-surface-container-high px-md py-xs rounded-full border border-outline-variant sunken-field">
+<span>ENTRY:</span> <span class="text-primary-fixed">1893.45</span>
+</div>
+</header>
+<!-- Ledger Entries (Bento Style Layout) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+<!-- Task 1: High Priority -->
+<article class="bg-surface-card bg-[url('https://lh3.googleusercontent.com/aida-public/AB6AXuDEe0d0Q3PGsdG4BsB7KYyh7_0cHklDjij-UtOBOXE3i1RgnNdMe6Bv6WNpTkJfD4beCuO-c3xrCYnGp0dic9smSYoka99AASLd5WeMrsj06YOasE1fU4BZaDE5-8PKTXaH2olCOgZW4KNdiJ-yaKvVxoRhyt3yANm9dyENVxxK4ObaL356_hdD9rYOL7xIcCjK4D_4fSdeogUeVhZEKtoxHyvYjzI_ASvtGcKYcGpZKxsbQVeyu3ggJoX4i9MbAcoceQ')] bg-cover bg-center bg-blend-soft-light rounded-lg p-lg border border-primary-light brass-bevel card-lift relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-sm">
+<span class="inline-flex items-center gap-xs px-sm py-xs bg-alert-rust text-on-error rounded-sm font-label-mono text-label-mono border border-on-error shadow-sm">
+<span class="material-symbols-outlined text-[14px]">warning</span> URGENT
+                        </span>
+</div>
+<div class="mb-sm">
+<span class="font-label-mono text-label-mono text-brass-dark">TSK-001</span>
+<h3 class="font-headline-md text-headline-md-mobile text-on-surface mt-xs">Chart Navigational Hazards</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Review coastal soundings near the Southern Cape. Suspected uncharted reefs reported by recent merchant vessels.</p>
+<div class="flex justify-between items-center mt-auto border-t border-primary-light pt-sm">
+<span class="font-label-mono text-label-mono text-ink-muted">DUE: 18:00 HRS</span>
+<button class="bg-gradient-to-b from-brass-light to-brass-dark text-ink-charcoal font-label-mono text-label-mono px-md py-xs rounded-sm brass-bevel brass-glow transition-all flex items-center gap-xs">
+<span class="material-symbols-outlined text-[16px]">edit</span> LOG
+                         </button>
+</div>
+</article>
+<!-- Task 2: Active -->
+<article class="bg-surface-card bg-[url('https://lh3.googleusercontent.com/aida-public/AB6AXuAYsqCtCYpN0FDb73sx-aPKRUkRCFwlkoYVW_w5yc0KEqJeKkhA_ZDbIvg9LwrqqfomvQiSTMdp7SjnGlKT2daqzfSIpwlQ90PtaiPoFkdwRfy36SbOnK30DG_TyFks6wGcUw0jTRLcOXv6VUTt4xTgu6JFlmLLbUGEJL1ya86NwInLHGLD3QYbYs4-l5zQ-xAJ2yUs0ant5lq_l2SgQNo1JgAQR7qJgZdiurOEm0KIFKjlWnlVYQZrLPfmq4_zElBZ6w')] bg-cover bg-center bg-blend-soft-light rounded-lg p-lg border border-primary-light brass-bevel card-lift relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-sm">
+<span class="inline-flex items-center gap-xs px-sm py-xs bg-accent-brass text-ink-charcoal rounded-sm font-label-mono text-label-mono border border-brass-dark shadow-sm bg-gradient-to-r from-brass-dark to-brass-light">
+<span class="material-symbols-outlined text-[14px]">play_arrow</span> ACTIVE
+                        </span>
+</div>
+<div class="mb-sm">
+<span class="font-label-mono text-label-mono text-brass-dark">TSK-042</span>
+<h3 class="font-headline-md text-headline-md-mobile text-on-surface mt-xs">Audit Quartermaster Supplies</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md">Inventory hardtack, salted meats, and fresh water reserves. Cross-reference with projected voyage duration.</p>
+<div class="flex justify-between items-center mt-auto border-t border-primary-light pt-sm">
+<span class="font-label-mono text-label-mono text-ink-muted">UPDATED: 08:30 HRS</span>
+<button class="bg-gradient-to-b from-brass-light to-brass-dark text-ink-charcoal font-label-mono text-label-mono px-md py-xs rounded-sm brass-bevel brass-glow transition-all flex items-center gap-xs">
+<span class="material-symbols-outlined text-[16px]">edit</span> LOG
+                         </button>
+</div>
+</article>
+<!-- Task 3: Standard -->
+<article class="bg-surface-card bg-[url('https://lh3.googleusercontent.com/aida-public/AB6AXuD3j1Zh0JpTA1C0FJHfqqeVYV2aUwEEFv6IacZyFYH7Rk9MazkDaYD7GaJlNEan5-lviY3fT6D8J_4rKmDtJ1Z5A4lvDBXDPvX0-eMZm9HbzVQ38k479YsbZSBQ_fD00VDzTVST9P4JPtjUtBZsKbysXfqKsdglo2aneFFC-AkPka-brS_P6hQygsRKkcbU-YVqR1SlIvFl-j48crKcnWDkOAGm7IrWqd8Cn4dWlLKv2C1tUv-NpjVYWHcP_otXckzWIg')] bg-cover bg-center bg-blend-soft-light rounded-lg p-lg border border-primary-light brass-bevel card-lift relative md:col-span-2 overflow-hidden flex flex-col md:flex-row gap-lg items-start md:items-center">
+<div class="flex-1">
+<div class="mb-sm">
+<span class="font-label-mono text-label-mono text-primary">TSK-089</span>
+<h3 class="font-headline-md text-headline-md-mobile text-on-surface mt-xs">Draft Correspondence to Admiralty</h3>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">Prepare formal report detailing findings from the recent expedition to the Northern Isles. Include cartographic updates.</p>
+</div>
+<div class="flex flex-col items-end gap-sm w-full md:w-auto">
+<span class="font-label-mono text-label-mono text-ink-muted bg-surface-container sunken-field px-sm py-xs rounded">PENDING REVIEW</span>
+<button class="bg-surface-container-high text-brass-light border border-brass-dark hover:bg-brass-dark hover:text-ink-charcoal font-label-mono text-label-mono px-md py-sm rounded-sm transition-all w-full md:w-auto flex justify-center items-center gap-xs">
+<span class="material-symbols-outlined text-[16px]">draft</span> OPEN DRAFT
+                         </button>
+</div>
+</article>
+</div>
+<!-- Quick Add Bar -->
+<div class="mt-lg bg-surface-container-high rounded-full p-xs flex items-center border border-primary-light shadow-md">
+<span class="material-symbols-outlined text-ink-muted ml-md">add</span>
+<input class="bg-transparent border-none focus:ring-0 text-on-surface font-label-mono text-label-mono flex-grow px-sm placeholder-ink-muted" placeholder="Engrave new task..." type="text"/>
+<button class="bg-brass-dark text-ink-charcoal rounded-full w-8 h-8 flex items-center justify-center brass-glow hover:bg-brass-light transition-colors">
+<span class="material-symbols-outlined text-[18px]">arrow_upward</span>
+</button>
+</div>
+</section>
+<!-- Right Sidebar: Postcard Digest -->
+<aside class="hidden md:flex fixed right-0 top-20 w-80 z-40 flex-col bg-surface-container dark:bg-surface-container rounded-l-xl h-[870px] my-auto border-l border-primary-light shadow-2xl shadow-[inset_-2px_0_10px_rgba(0,0,0,0.3)] overflow-y-auto overflow-x-hidden p-md">
+<header class="mb-md text-center border-b border-primary-light pb-sm">
+<img class="w-16 h-16 rounded-full mx-auto mb-sm border-2 border-brass-dark object-cover shadow-inner" data-alt="A vintage, sepia-toned circular portrait of an distinguished 19th-century academic or naval officer with a slight beard, wearing formal attire, acting as an avatar." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDr1gKr4LkXZ2wWyBrk-QoWQCcW8O0chp7yAt5BT0DFHEPg7M8Nwt3MyXTacr1s6JhGWLCzfS1wRh1pPErh9I0z_5LX5-csmfyPIW5SxBEiYMjkO-NdYP2vFl0R0bdtiP96MbPZGrUpjLrbMdnH1qBHdtkHaxZ17hn7c2JpeirxAEQFRLYAnZAdD6VPYbwNnIPdZzaLkA_x-Q2pgGD7ONRRv-MyoQpnlOX_04XBnU7UXJyEXD3Z7DHUcSsiHLF2Mcb45A"/>
+<h2 class="font-headline-md text-headline-md-mobile text-on-surface">Postcard Digest</h2>
+<p class="font-accent-script text-accent-script text-on-secondary-container">Daily Correspondence</p>
+</header>
+<!-- Navigation Tabs (Internal to Sidebar) -->
+<nav class="flex flex-col gap-xs mb-lg">
+<a class="bg-parchment-deep text-ink-charcoal rounded-l-lg shadow-md hover:translate-x-[-4px] transition-transform duration-300 hover:rotate-1 flex items-center gap-sm p-sm" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">mark_as_unread</span>
+<span class="font-label-mono text-label-mono font-bold">Digest</span>
+</a>
+<a class="text-on-surface-variant hover:bg-surface-bright rounded-l-lg hover:translate-x-[-4px] transition-transform duration-300 hover:rotate-1 flex items-center gap-sm p-sm" href="#">
+<span class="material-symbols-outlined">history_edu</span>
+<span class="font-label-mono text-label-mono">Notifications</span>
+</a>
+<a class="text-on-surface-variant hover:bg-surface-bright rounded-l-lg hover:translate-x-[-4px] transition-transform duration-300 hover:rotate-1 flex items-center gap-sm p-sm" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="font-label-mono text-label-mono">Summaries</span>
+</a>
+<a class="text-on-surface-variant hover:bg-surface-bright rounded-l-lg hover:translate-x-[-4px] transition-transform duration-300 hover:rotate-1 flex items-center gap-sm p-sm" href="#">
+<span class="material-symbols-outlined">edit_note</span>
+<span class="font-label-mono text-label-mono">Notes</span>
+</a>
+</nav>
+<!-- Postcard Stack -->
+<div class="flex-grow flex flex-col gap-md relative">
+<!-- Postcard 1 -->
+<div class="bg-parchment-deep bg-[url('https://lh3.googleusercontent.com/aida-public/AB6AXuCP7pQxkHMya1RpBUzDeMICfeiukYv2dA-GDYx6r0GsZiCBBnobN5iGxyF6G_EnycuJPJTFWHY1_q-RgSMXfvLAO8jsmG5SvoHSgrs1Mw648xMeLNPShf8NGPj2IB8hLib2jTpBGNR0Bv815_ixnenxZuOrjLTpF_gtLnjk0dX_txLdL9UMTAWU5rMRw8mk5gFLeEJG1ZTAvARa1Zqpy10iGUJQjH4hqgrEhE1imcg8LWKNaPkmod3AgkfqhoIuW_Am2Q')] bg-cover bg-center bg-blend-soft-light rounded-sm p-sm shadow-md transform rotate-[-2deg] hover:rotate-0 transition-transform relative cursor-pointer border border-on-secondary-container/30">
+<div class="absolute top-2 right-2 w-8 h-10 border border-alert-rust flex items-center justify-center opacity-70">
+<span class="font-display-hero text-[10px] text-alert-rust uppercase">Stamp</span>
+</div>
+<p class="font-accent-script text-accent-script text-ink-charcoal leading-tight pr-10 mb-xs">
+                         "The weather held steady across the channel. Supplies replenished at port."
+                     </p>
+<span class="font-label-mono text-[10px] text-on-tertiary-fixed-variant">- Chief Mate, 14th Oct</span>
+</div>
+<!-- Postcard 2 -->
+<div class="bg-parchment-deep bg-[url('https://lh3.googleusercontent.com/aida-public/AB6AXuAWjwWOo-lfQ0H34Ayac0YJ-y2i4owYhBoORQpia6zdfykOLZFUq0wS8IWNe_sllV-YhhrcRl2dhGe_XljECMbMqKvxwqkUCNl10vSfms4k8FPs9sc1M4pixcvAbOb7ZZ7j8YAfrBlu5cMSQ3t2tYRo1PPgbQRzz9cft2Wvhc0q69IWhNBAzuI0j5KXC7OFx34-sW98LRLorzt5URyDrl22mBvoKiGTGqSIaR7jjjL_HHfXFxrkgnMpm87Ns4cm7Cwh2w')] bg-cover bg-center bg-blend-soft-light rounded-sm p-sm shadow-md transform rotate-[1deg] hover:rotate-0 transition-transform relative cursor-pointer border border-on-secondary-container/30">
+<div class="absolute top-2 right-2 w-8 h-10 border border-postal-blue flex items-center justify-center opacity-70">
+<span class="font-display-hero text-[10px] text-postal-blue uppercase">Post</span>
+</div>
+<p class="font-accent-script text-accent-script text-ink-charcoal leading-tight pr-10 mb-xs">
+                         "Requested charts arrived via courier. Minor discrepancies noted in sector 4."
+                     </p>
+<span class="font-label-mono text-[10px] text-on-tertiary-fixed-variant">- Navigator, 13th Oct</span>
+</div>
+</div>
+<button class="mt-auto bg-primary-light text-brass-light border border-brass-dark font-label-mono text-label-mono py-sm rounded-sm hover:bg-brass-dark hover:text-ink-charcoal transition-colors uppercase tracking-widest">
+                New Entry
+            </button>
+</aside>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-center pb-safe">
+<div class="bg-primary-container dark:bg-primary-container rounded-full mb-6 mx-auto max-w-md border border-brass-dark/30 shadow-brass-glow shadow-[0_0_20px_rgba(212,175,55,0.2)] flex items-center px-sm py-xs gap-md">
+<a class="text-on-primary-container p-3 flex flex-col items-center hover:bg-primary-light rounded-full transition-all" href="#">
+<span class="material-symbols-outlined">map</span>
+<span class="font-label-mono text-[10px] uppercase mt-xs hidden">Atlas</span>
+</a>
+<a class="bg-brass-dark text-ink-charcoal rounded-full p-3 scale-110 flex flex-col items-center hover:bg-primary-light transition-all shadow-md" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">task_alt</span>
+<span class="font-label-mono text-[10px] uppercase mt-xs hidden">Ledger</span>
+</a>
+<a class="text-on-primary-container p-3 flex flex-col items-center hover:bg-primary-light rounded-full transition-all" href="#">
+<span class="material-symbols-outlined">layers</span>
+<span class="font-label-mono text-[10px] uppercase mt-xs hidden">Deck</span>
+</a>
+</div>
+</nav>
+</body></html>

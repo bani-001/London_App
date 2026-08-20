@@ -1,0 +1,23 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/(app)/archive/page": "app/(app)/archive/page.js",
+  "/(app)/atlas/page": "app/(app)/atlas/page.js",
+  "/(app)/academics/page": "app/(app)/academics/page.js",
+  "/(app)/citadel/page": "app/(app)/citadel/page.js",
+  "/(app)/dashboard/page": "app/(app)/dashboard/page.js",
+  "/(app)/deck/page": "app/(app)/deck/page.js",
+  "/(app)/digest/page": "app/(app)/digest/page.js",
+  "/(app)/inbox/page": "app/(app)/inbox/page.js",
+  "/(app)/forge/page": "app/(app)/forge/page.js",
+  "/(app)/tasks/page": "app/(app)/tasks/page.js",
+  "/(app)/summaries/page": "app/(app)/summaries/page.js",
+  "/(auth)/forgot-password/page": "app/(auth)/forgot-password/page.js",
+  "/(app)/settings/page": "app/(app)/settings/page.js",
+  "/(auth)/login/page": "app/(auth)/login/page.js",
+  "/api/ai/prioritize/route": "app/api/ai/prioritize/route.js",
+  "/(auth)/onboarding/page": "app/(auth)/onboarding/page.js",
+  "/api/integrations/github/route": "app/api/integrations/github/route.js",
+  "/api/integrations/leetcode/route": "app/api/integrations/leetcode/route.js",
+  "/(auth)/signup/page": "app/(auth)/signup/page.js",
+  "/page": "app/page.js"
+}

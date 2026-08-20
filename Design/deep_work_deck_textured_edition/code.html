@@ -1,0 +1,436 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>London - Deep Work Deck</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&amp;family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&amp;family=IBM+Plex+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#ab8853",
+                        "surface": "#131315",
+                        "surface-container-high": "#2a2a2c",
+                        "surface-container": "#1f1f21",
+                        "surface-bright": "#39393b",
+                        "on-error": "#690005",
+                        "alert-rust": "#A63A2E",
+                        "brass-light": "#D4AF37",
+                        "surface-container-highest": "#353437",
+                        "outline": "#8f9098",
+                        "on-primary-fixed-variant": "#3b4761",
+                        "primary-dark": "#111A2C",
+                        "brass-dark": "#8A6D3B",
+                        "on-tertiary": "#432c00",
+                        "on-secondary-container": "#bbb5a7",
+                        "primary-container": "#1b2740",
+                        "background": "#131315",
+                        "tertiary-fixed": "#ffdeae",
+                        "on-tertiary-fixed-variant": "#5d4213",
+                        "secondary": "#ccc6b8",
+                        "on-secondary-fixed": "#1e1b13",
+                        "secondary-fixed": "#e9e2d3",
+                        "surface-container-lowest": "#0e0e10",
+                        "on-primary": "#24304a",
+                        "primary": "#bac6e6",
+                        "surface-container-low": "#1b1b1d",
+                        "primary-fixed": "#d8e2ff",
+                        "primary-fixed-dim": "#bac6e6",
+                        "parchment-deep": "#E8DCC4",
+                        "tertiary-fixed-dim": "#e8c086",
+                        "on-secondary-fixed-variant": "#4a473c",
+                        "primary-light": "#243353",
+                        "surface-tint": "#bac6e6",
+                        "tertiary": "#e8c086",
+                        "status-amber": "#C97D32",
+                        "error": "#ffb4ab",
+                        "inverse-surface": "#e4e2e4",
+                        "on-primary-fixed": "#0f1b34",
+                        "on-background": "#e4e2e4",
+                        "on-surface-variant": "#c5c6ce",
+                        "surface-dim": "#131315",
+                        "on-tertiary-fixed": "#281800",
+                        "secondary-container": "#4a473c",
+                        "inverse-primary": "#525e7a",
+                        "surface-card": "#1F2D4A",
+                        "on-surface": "#e4e2e4",
+                        "surface-variant": "#353437",
+                        "error-container": "#93000a",
+                        "groove-teal": "#3A7580",
+                        "tertiary-container": "#372300",
+                        "success-sage": "#3D6952",
+                        "on-primary-container": "#828eac",
+                        "ink-muted": "#8E9AA8",
+                        "on-error-container": "#ffdad6",
+                        "postal-blue": "#2B3A67",
+                        "inverse-on-surface": "#303032",
+                        "ink-charcoal": "#1A1A1E",
+                        "outline-variant": "#45474d",
+                        "on-secondary": "#333026",
+                        "secondary-fixed-dim": "#ccc6b8"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "3xl": "48px",
+                        "margin": "24px",
+                        "xl": "24px",
+                        "lg": "16px",
+                        "gutter": "32px",
+                        "xs": "4px",
+                        "sm": "8px",
+                        "md": "12px",
+                        "2xl": "32px"
+                    },
+                    "fontFamily": {
+                        "display-hero": ["Fraunces", "serif"],
+                        "label-mono": ["JetBrains Mono", "monospace"],
+                        "headline-lg": ["Fraunces", "serif"],
+                        "headline-md": ["Fraunces", "serif"],
+                        "accent-script": ["Caveat", "cursive"],
+                        "body-md": ["IBM Plex Sans", "sans-serif"],
+                        "body-lg": ["IBM Plex Sans", "sans-serif"],
+                        "headline-lg-mobile": ["Fraunces", "serif"]
+                    },
+                    "fontSize": {
+                        "display-hero": ["144px", { "lineHeight": "160px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "label-mono": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "headline-lg": ["48px", { "lineHeight": "56px", "fontWeight": "600" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "accent-script": ["24px", { "lineHeight": "32px", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .texture-noise {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.05;
+            pointer-events: none;
+        }
+        
+        .vinyl-grooves {
+            background: repeating-radial-gradient(
+                circle at center,
+                rgba(0, 0, 0, 0.4) 0px,
+                rgba(0, 0, 0, 0.5) 1px,
+                rgba(0, 0, 0, 0.3) 2px,
+                rgba(0, 0, 0, 0.4) 3px
+            );
+        }
+
+        .spin-slow {
+            animation: spin 8s linear infinite;
+        }
+
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .brass-gradient {
+            background: linear-gradient(135deg, #D4AF37 0%, #8A6D3B 100%);
+        }
+        
+        .brass-text-gradient {
+            background: linear-gradient(135deg, #D4AF37 0%, #8A6D3B 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .shadow-beveled {
+            box-shadow: 
+                inset 0 1px 0 rgba(255,255,255,0.1),
+                0 10px 20px rgba(0,0,0,0.5);
+        }
+        
+        .inset-press {
+            box-shadow: inset 0 2px 5px rgba(0,0,0,0.8);
+        }
+
+        .waveform-bar {
+            animation: wave 1s ease-in-out infinite alternate;
+        }
+        
+        .waveform-bar:nth-child(2) { animation-delay: 0.2s; }
+        .waveform-bar:nth-child(3) { animation-delay: 0.4s; }
+        .waveform-bar:nth-child(4) { animation-delay: 0.6s; }
+        
+        @keyframes wave {
+            0% { transform: scaleY(0.2); }
+            100% { transform: scaleY(1); }
+        }
+    </style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body class="bg-background text-on-surface min-h-screen overflow-x-hidden selection:bg-brass-dark selection:text-ink-charcoal font-body-md relative">
+<!-- Background Shader -->
+<div class="fixed inset-0 z-[-1]" id="shader-background"><canvas width="1280" height="1024" style="display: block; width: 1280px; height: 1024px;"></canvas></div>
+<script>
+        const vertexShader = `
+            varying vec2 v_texCoord;
+            void main() {
+                v_texCoord = uv;
+                gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+            }
+        `;
+        const fragmentShader = `
+precision highp float;
+uniform float u_time;
+uniform vec2 u_resolution;
+varying vec2 v_texCoord;
+
+// Simple noise function
+float hash(vec2 p) {
+    p = fract(p * vec2(123.34, 456.21));
+    p += dot(p, p + 45.32);
+    return fract(p.x * p.y);
+}
+
+float noise(vec2 p) {
+    vec2 i = floor(p);
+    vec2 f = fract(p);
+    float a = hash(i);
+    float b = hash(i + vec2(1.0, 0.0));
+    float c = hash(i + vec2(0.0, 1.0));
+    float d = hash(i + vec2(1.0, 1.0));
+    vec2 u = f * f * (3.0 - 2.0 * f);
+    return mix(a, b, u.x) + (c - a) * u.y * (1.0 - u.x) + (d - b) * u.x * u.y;
+}
+
+void main() {
+    vec2 uv = v_texCoord;
+    
+    // London Navy Base
+    vec3 color1 = vec3(0.066, 0.094, 0.165); // #111A2C
+    vec3 color2 = vec3(0.106, 0.153, 0.251); // #1B2740
+    
+    float n = noise(uv * 3.0 + u_time * 0.1);
+    vec3 color = mix(color1, color2, n);
+    
+    // Add a very subtle parchment grain
+    float grain = hash(uv + u_time * 0.01) * 0.03;
+    color += grain;
+    
+    gl_FragColor = vec4(color, 1.0);
+}
+`;
+
+        const scene = new THREE.Scene();
+        const camera = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
+        const renderer = new THREE.WebGLRenderer({ antialias: false, alpha: true });
+        
+        const container = document.getElementById('shader-background');
+        renderer.setSize(window.innerWidth, window.innerHeight);
+        container.appendChild(renderer.domElement);
+
+        const geometry = new THREE.PlaneGeometry(2, 2);
+        const uniforms = {
+            u_time: { value: 0.0 },
+            u_resolution: { value: new THREE.Vector2(window.innerWidth, window.innerHeight) }
+        };
+        const material = new THREE.ShaderMaterial({
+            vertexShader,
+            fragmentShader,
+            uniforms
+        });
+        const mesh = new THREE.Mesh(geometry, material);
+        scene.add(mesh);
+
+        let startTime = Date.now();
+        function animate() {
+            requestAnimationFrame(animate);
+            uniforms.u_time.value = (Date.now() - startTime) * 0.001;
+            renderer.render(scene, camera);
+        }
+        animate();
+
+        window.addEventListener('resize', () => {
+            renderer.setSize(window.innerWidth, window.innerHeight);
+            uniforms.u_resolution.value.set(window.innerWidth, window.innerHeight);
+        });
+    </script>
+<!-- Magnolia Texture Overlay -->
+<div class="fixed inset-0 z-[-1] pointer-events-none mix-blend-overlay bg-cover bg-center opacity-15" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCZ57yVsFFXPTapPawJp7dW4iWj-9PaLmyhfCngdWyk83qPG6eOSrNFmjkPp-F28VmWPyA7TLZXvZJJCmeuAF73RMT9_5r8kFxF0OdSoy80-5tJJGSiW5BHDjmjEhab6leXuYJgXotMkm6jbz3jdhabzb4Qx9WhbdIL4eWjc-E0KbNLBPYEWm9-TQtIYysg-tdxcWe69Zlm85QrzXTw_WTB8HLWo0I1-AsGcB0EHm5FlxmY195jhefap-qo3PAtyjVrng')"></div>
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center max-w-full px-margin bg-primary-dark/80 backdrop-blur-md dark:bg-primary-dark/80 rounded-b-full pt-4 pb-8 border-b-2 border-brass-dark shadow-[0_10px_30px_rgba(0,0,0,0.5)] shadow-2xl hidden md:flex">
+<div class="flex items-center gap-xl">
+<img alt="London Brand Logo" class="h-12 w-auto object-contain drop-shadow-md rounded-md" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCN9hepTlt2VcECrwghCoEgRxXSM7PV-Eiiwhfdite5B47lovjUoTFDFb4eNviYyOGjrRXbAT4NpPTN-XND-G4DgzpAec1Ig0Q_c7PpNAOPe01Jg3gh6rhxyJ8mIpsuASGwcLX8DUYLIcsvwMTqVZAK54igmDj_vYS3xDTElqu7N4ewq18atiUcsKC-mlZ7MWvtoiiJK3FRtnL8fm-ne8TxhfVIPfmQPkrpIIfIYU05UwTRZkL1xb22">
+<nav class="flex items-center gap-lg ml-xl">
+<a class="font-headline-md text-headline-md uppercase tracking-widest text-on-primary-container opacity-70 hover:opacity-100 transition-opacity hover:text-brass-light hover:scale-105 transition-transform scale-95 duration-200 ease-in-out" href="#">Atlas</a>
+<a class="font-headline-md text-headline-md uppercase tracking-widest text-on-primary-container opacity-70 hover:opacity-100 transition-opacity hover:text-brass-light hover:scale-105 transition-transform scale-95 duration-200 ease-in-out" href="#">Ledger</a>
+<a class="font-headline-md text-headline-md uppercase tracking-widest text-brass-light border-b-2 border-brass-light pb-1 hover:text-brass-light hover:scale-105 transition-transform scale-95 duration-200 ease-in-out" href="#">Deck</a>
+<a class="font-headline-md text-headline-md uppercase tracking-widest text-on-primary-container opacity-70 hover:opacity-100 transition-opacity hover:text-brass-light hover:scale-105 transition-transform scale-95 duration-200 ease-in-out" href="#">Archives</a>
+</nav>
+</div>
+<div class="flex items-center gap-md text-brass-light dark:text-brass-light">
+<button class="p-2 rounded-full hover:bg-primary-light transition-colors group">
+<span class="material-symbols-outlined text-2xl group-hover:scale-110 transition-transform">settings</span>
+</button>
+<button class="p-2 rounded-full hover:bg-primary-light transition-colors group">
+<span class="material-symbols-outlined text-2xl group-hover:scale-110 transition-transform">mail</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-32 pb-32 md:pt-48 md:pb-margin px-margin max-w-[1280px] mx-auto min-h-screen relative flex flex-col md:flex-row gap-gutter">
+<!-- Left Column: The Deck -->
+<section class="flex-1 relative z-10 flex flex-col items-center justify-center">
+<!-- Turntable Deck -->
+<div class="relative w-full max-w-[600px] aspect-square bg-surface-container rounded-xl shadow-beveled p-lg md:p-xl border border-primary-light overflow-hidden group">
+<!-- Inner Platter Deck -->
+<div class="absolute inset-4 bg-surface-container-low rounded-lg shadow-inner inset-press flex items-center justify-center border border-outline/20">
+<!-- Vinyl Record -->
+<div class="relative w-[90%] aspect-square rounded-full flex items-center justify-center shadow-2xl spin-slow border-4 border-surface-container-highest overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover scale-[1.3] opacity-100" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcETz69thOb059bxAidF8euwkqZpa5uGBZhbPMToY-lXWy_X6JMShZUxiN7lecZNumLy4uXU6KWFpGZYZpJ9LoDDGGmTeDWNpU0cnpmDhq3uyBKrOsBn_b5COVC-gc8nw7lJb6dpTFgLdj6DuNjhi7xaxkxrxqrg5FBnqrYESMk2hetSNKmeZPJTBDXe_EWcECh_LSjrbIj2QQGnwkKjo0YRsayg9NUvKd1QHRor_3vWQ7iyKAhYdaAhJ5RWk_cx5VMQ">
+<div class="absolute inset-0 rounded-full vinyl-grooves opacity-60"></div>
+<div class="absolute inset-0 bg-groove-teal/30 rounded-full mix-blend-color"></div>
+<!-- Center Label (Spotify Art) -->
+<div class="relative w-1/3 aspect-square rounded-full bg-parchment-deep shadow-beveled flex items-center justify-center border-2 border-brass-light overflow-hidden z-10">
+<img class="absolute inset-0 w-full h-full object-cover mix-blend-multiply opacity-80" data-alt="A stylized, vintage-looking album cover art featuring abstract geometric shapes in warm amber and deep navy tones, creating a scholarly yet modern mood, well-lit to highlight the textures." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWgfOaLuYYlPRmYrhO2Zb4mg9iRghkYd7QrBWJK-HbMbWsJza2ENVlEhwaZLNxRLCl_D525m2bEEwOC1-RGjb2h1pBuPVtm2YxED3fTqRfeNSSXBv1nAAvAetHePY-ZwrXGQME19QMjlFX4r2Rs7P3cs7ya9zozxVXefAgxVaXRSBnVWxhphacjcczHS2W1j_6Ly5ffcftPXOwyu9swQM03qo_mgK6-6MnuaQINkqcYfn-Bw9x0f3l">
+<div class="absolute inset-0 border-[6px] border-black/10 rounded-full pointer-events-none"></div>
+<!-- Spindle -->
+<div class="w-4 h-4 rounded-full bg-surface-bright shadow-inner border border-outline relative z-10">
+<div class="absolute inset-[3px] rounded-full bg-surface-container-highest shadow-[inset_0_1px_2px_rgba(0,0,0,0.8)]"></div>
+</div>
+</div>
+</div>
+<!-- Tonearm Assembly -->
+<div class="absolute top-8 right-8 w-16 h-full pointer-events-none">
+<!-- Pivot -->
+<div class="absolute top-0 right-0 w-16 h-16 rounded-full bg-surface-bright shadow-beveled border border-outline/50 flex items-center justify-center">
+<div class="w-8 h-8 rounded-full brass-gradient shadow-inner"></div>
+</div>
+<!-- Arm -->
+<div class="absolute top-8 right-8 w-2 h-64 bg-gradient-to-r from-gray-300 via-gray-100 to-gray-400 origin-top rotate-[25deg] shadow-lg rounded-full border border-gray-500/50">
+<!-- Headshell -->
+<div class="absolute bottom-[-16px] left-1/2 -translate-x-1/2 w-8 h-12 bg-surface-container-highest rounded-sm shadow-xl border border-outline flex flex-col items-center justify-end p-1 transform -rotate-[15deg]">
+<div class="w-1 h-3 brass-gradient rounded-full"></div>
+<div class="w-full h-1 bg-alert-rust mt-1"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Controls Bottom Left -->
+<div class="absolute bottom-8 left-8 flex gap-md z-20">
+<button class="w-12 h-12 rounded-full brass-gradient shadow-beveled flex items-center justify-center hover:scale-105 active:scale-95 transition-transform border border-brass-light/50 group">
+<span class="material-symbols-outlined text-ink-charcoal" data-weight="fill">play_arrow</span>
+</button>
+<div class="w-12 h-12 rounded-full bg-surface-container-highest inset-press border border-outline/30 flex items-center justify-center">
+<div class="w-8 h-8 rounded-full brass-gradient shadow-beveled relative cursor-pointer rotate-45 group-hover:rotate-90 transition-transform duration-300">
+<div class="absolute top-1 left-1/2 -translate-x-1/2 w-1 h-2 bg-ink-charcoal rounded-full"></div>
+</div>
+</div>
+</div>
+<!-- Avatar & Focus Lever Bottom Right -->
+<div class="absolute bottom-8 right-8 z-20 flex items-center gap-md">
+<!-- London Avatar Interaction -->
+<div class="relative group cursor-pointer hover:scale-105 transition-transform">
+<div class="w-14 h-14 rounded-full border-2 border-brass-light shadow-beveled overflow-hidden bg-primary-dark">
+<img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCk-5PP0kchUTrwJ_Mc7PXFiCYY_L2xK1cACpEc0DExClkgaRNmHog3Bn8bA6bzEqTixvc4wxg4FbG2iLnBXV0UAszMH5LAzkgDdT-cAOnQk_zl8whvbfgI-NMMv5qwQKFs0yaMLwKc8ICfJOloedhK-Uek4XoDdkR4uaXEwqMlxh1tpTlIw7mBck9cUaGxFOxzLswothWsOZXqsrmY5pjh6y-gyEyMuN3hHhT6APFDyGb1mXnhmCR8KSzqEZu1xrxG9g">
+</div>
+<div class="absolute -bottom-1 -right-1 w-6 h-6 bg-surface-container-highest rounded-full border border-brass-light flex items-end justify-center gap-[2px] p-1 pb-1.5 shadow-md">
+<div class="w-0.5 h-full bg-brass-light waveform-bar rounded-full"></div>
+<div class="w-0.5 h-3/4 bg-brass-light waveform-bar rounded-full"></div>
+<div class="w-0.5 h-1/2 bg-brass-light waveform-bar rounded-full"></div>
+<div class="w-0.5 h-full bg-brass-light waveform-bar rounded-full"></div>
+</div>
+</div>
+<button class="px-lg py-sm brass-gradient text-ink-charcoal font-label-mono text-label-mono uppercase rounded-md shadow-beveled border-t border-brass-light flex items-center gap-sm hover:brightness-110 active:translate-y-[2px] transition-all">
+<span class="material-symbols-outlined text-lg">timer</span>
+                        Engage Focus
+                    </button>
+</div>
+</div>
+<!-- Track Info Below Deck -->
+<div class="mt-lg text-center max-w-md w-full relative p-md rounded-xl overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center mix-blend-overlay opacity-20 pointer-events-none" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBTqRBrpgAMFY5tAvM_5HK2L0Nm7jHcuClD5ObQ3Flm-fjHIjKWoFquPX-fTeMDd7UW63VAfgcnxUI8ci6tyawcx3epqPnnibFpPyqJwcFu5s9qVjAOYQr2_Op48koqP5USYpz4ATun4Qm_KNgkleVhmyZmE8Qy7VkvWdZbW9VWAiBqHmkwWnHOJe88hC069kS3pS_4NoT-pZrWJErwmnJBXC4ntLsv6v_KStkKvw9EJfv-sQ7fwqWqtLbIpQHhvUl6yg')"></div>
+<div class="relative z-10">
+<h2 class="font-headline-lg text-headline-md text-on-surface mb-xs drop-shadow-md">Midnight Study Session</h2>
+<p class="font-label-mono text-label-mono text-on-surface-variant uppercase tracking-widest flex items-center justify-center gap-xs">
+<span class="material-symbols-outlined text-sm text-brass-light">graphic_eq</span>
+                        Lofi Cartography Vol. 1
+                    </p>
+<!-- Progress Bar -->
+<div class="mt-md w-full h-1 bg-surface-container inset-press rounded-full overflow-hidden relative backdrop-blur-sm">
+<div class="absolute top-0 left-0 h-full w-1/3 bg-groove-teal shadow-[0_0_10px_rgba(58,117,128,0.8)] rounded-full"></div>
+</div>
+<div class="flex justify-between mt-sm font-label-mono text-[10px] text-ink-muted">
+<span class="">14:32</span>
+<span class="">45:00</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Right Column: Sidebar & Telemetry -->
+<aside class="w-full md:w-80 flex flex-col gap-xl relative z-10 mt-xl md:mt-0 p-lg rounded-2xl overflow-hidden border border-primary-light/30 shadow-2xl">
+<!-- Tartan Pinstripe Background -->
+<div class="absolute inset-0 bg-cover bg-center mix-blend-overlay opacity-20 pointer-events-none z-[-1]" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAYNePVdHDKMFyUvLVwQYGFEBZgWwWSSzBaeULnmO9eyibFylC5QNHvnwTipZwZCiYXKke2TLvk9zabyiaUUBmFrp9r97f8CqxkRomw2af7a_uEvPVj560K1pJYZc4cDXdf9aQCul49EcYOqgDdkjDyuDWLRKYjPMqQ_OPxFJ6SW8oy7fGFY05zKgmK8MV_G4L4nGtRGYLFdu_vE561bP5sIkBL8OUb0UwjdZbAWViPji5fn4SC_EdKZH8Cj1RwQWh1EQ')"></div>
+<div class="absolute inset-0 bg-surface-card/80 backdrop-blur-md z-[-1]"></div>
+<!-- Session Stats Bento -->
+<div class="bg-surface-container/50 rounded-xl border border-primary-light/50 p-lg shadow-beveled flex flex-col gap-md backdrop-blur-sm">
+<h3 class="font-headline-md text-headline-md-mobile text-on-surface border-b border-primary-light/50 pb-sm">Ledger</h3>
+<div class="grid grid-cols-2 gap-sm">
+<div class="bg-surface-container-high/80 rounded-lg p-md inset-press flex flex-col">
+<span class="font-label-mono text-[10px] text-on-surface-variant uppercase">Current Streak</span>
+<span class="font-headline-md text-headline-md text-brass-light mt-auto">3 <span class="text-sm font-body-md text-on-surface-variant">hrs</span></span>
+</div>
+<div class="bg-surface-container-high/80 rounded-lg p-md inset-press flex flex-col">
+<span class="font-label-mono text-[10px] text-on-surface-variant uppercase">Deep Work</span>
+<span class="font-headline-md text-headline-md text-groove-teal mt-auto">82<span class="text-sm font-body-md text-on-surface-variant">%</span></span>
+</div>
+</div>
+<!-- Active Tasks -->
+<div class="mt-sm">
+<span class="font-label-mono text-[10px] text-on-surface-variant uppercase mb-sm block">Active Objectives</span>
+<ul class="flex flex-col gap-sm">
+<li class="flex items-center gap-md font-body-md text-sm text-on-surface bg-surface-container/80 p-sm rounded border-l-2 border-brass-light shadow-sm">
+<span class="material-symbols-outlined text-brass-light text-sm">radio_button_unchecked</span>
+                            Map out new architecture
+                        </li>
+<li class="flex items-center gap-md font-body-md text-sm text-on-surface-variant bg-surface-container/80 p-sm rounded border-l-2 border-surface-bright opacity-60 shadow-sm">
+<span class="material-symbols-outlined text-success-sage text-sm">check_circle</span>
+                            Review Q3 analytics
+                        </li>
+</ul>
+</div>
+</div>
+<!-- London Note Bubble -->
+
+</aside>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-center pb-safe md:hidden">
+<div class="bg-primary-container/90 backdrop-blur-md dark:bg-primary-container/90 rounded-full mb-6 mx-auto max-w-md border border-brass-dark/30 shadow-[0_0_20px_rgba(212,175,55,0.2)] flex px-2 py-2 gap-2 shadow-brass-glow">
+<button class="text-on-primary-container p-3 hover:bg-primary-light rounded-full transition-all flex flex-col items-center gap-1 group">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">map</span>
+<span class="font-label-mono text-label-mono uppercase text-[10px]">Atlas</span>
+</button>
+<button class="text-on-primary-container p-3 hover:bg-primary-light rounded-full transition-all flex flex-col items-center gap-1 group">
+<span class="material-symbols-outlined group-hover:scale-110 transition-transform">task_alt</span>
+<span class="font-label-mono text-label-mono uppercase text-[10px]">Ledger</span>
+</button>
+<button class="bg-brass-dark text-ink-charcoal rounded-full p-3 scale-110 shadow-lg flex flex-col items-center gap-1 active:scale-90 duration-150">
+<span class="material-symbols-outlined">layers</span>
+<span class="font-label-mono text-label-mono uppercase text-[10px] font-bold">Deck</span>
+</button>
+</div>
+</nav>
+
+
+</body></html>
